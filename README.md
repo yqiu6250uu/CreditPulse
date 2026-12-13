@@ -86,5 +86,5 @@ uv pip install --python .venv/bin/python -e ".[dev]"
 
 ## Author
 
-Yuqi Qiu | MSc Political Economy of Late Development (Merit), LSE | BSc Political Economy (2:1), KCL  
-Portfolio & interactive workbench: https://equitylens-portfolio-v01.pages.dev/
+Yuqi Qiu | MSc Political Economy of Late Development, LSE | BSc Political Economy, KCL  
+Independent financial research and quantitative risk portfolio: https://equitylens-portfolio-v01.pages.dev/
