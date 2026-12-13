@@ -1,0 +1,51 @@
+{
+  "generated_at_utc": "2026-12-12T10:51:07.657102+00:00",
+  "start_date": "2019-01-02",
+  "end_date": "2026-12-11",
+  "trading_days": 1998,
+  "portfolio_notional_usd": 10000000.0,
+  "assets": {
+    "SPY": {
+      "name": "SPDR S&P 500 ETF",
+      "region": "US",
+      "asset_class": "Equity",
+      "weight": 0.25
+    },
+    "QQQ": {
+      "name": "Invesco QQQ Trust (Nasdaq-100)",
+      "region": "US",
+      "asset_class": "Tech Equity",
+      "weight": 0.15
+    },
+    "EWH": {
+      "name": "iShares MSCI Hong Kong ETF",
+      "region": "APAC (HK)",
+      "asset_class": "Equity",
+      "weight": 0.1
+    },
+    "EWS": {
+      "name": "iShares MSCI Singapore ETF",
+      "region": "APAC (SG)",
+      "asset_class": "Equity",
+      "weight": 0.1
+    },
+    "TLT": {
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "region": "US",
+      "asset_class": "Long-Duration Rates",
+      "weight": 0.2
+    },
+    "LQD": {
+      "name": "iShares iBoxx $ IG Corporate Bond ETF",
+      "region": "US",
+      "asset_class": "IG Credit",
+      "weight": 0.1
+    },
+    "GLD": {
+      "name": "SPDR Gold Shares",
+      "region": "Global",
+      "asset_class": "Macro Hedge",
+      "weight": 0.1
+    }
+  }
+}

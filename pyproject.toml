@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creditpulse"
+version = "1.0.0"
+description = "Corporate Credit Stress-Testing, Merton PD/EL & Multi-Asset Market VaR/CVaR Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Yuqi Qiu", email = "yqiu6250@gmail.com" }]
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "yfinance>=0.2.50",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

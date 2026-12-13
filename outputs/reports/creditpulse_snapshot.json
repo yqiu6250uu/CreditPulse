@@ -1,0 +1,5774 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-13T17:20:50.415914+00:00",
+  "risk_free_rate": 0.0488,
+  "credit_module": {
+    "issuers": [
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "cik": "0000050863",
+        "sector": "Semiconductors (Capital-Intensive Foundry)",
+        "credit_tier": "Stressed / Downgrade-Watch IG",
+        "is_manufacturing": true,
+        "fiscal_year": 2025,
+        "fiscal_period_end": "2025-12-27",
+        "filing_date": "2026-01-23",
+        "accession_number": "0000050863-26-000011",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/0000050863-26-000011-index.htm",
+        "revenue": 52853.0,
+        "ebit": -2214.0,
+        "da": 10757.0,
+        "ebitda": 8543.0,
+        "interest_expense": 1091.0,
+        "cash_taxes": 2299.0,
+        "operating_cash_flow": 9697.0,
+        "total_capex": 14646.0,
+        "maintenance_capex": 6342.36,
+        "cash_and_st_investments": 37416.0,
+        "short_term_debt": 2499.0,
+        "long_term_debt": 44086.0,
+        "total_debt": 46585.0,
+        "current_assets": 63688.0,
+        "current_liabilities": 31575.0,
+        "total_assets": 211429.0,
+        "total_liabilities": 97148.0,
+        "retained_earnings": 48983.0,
+        "book_equity": 114281.0,
+        "scheduled_principal_due": 2500.0,
+        "floating_debt_ratio": 0.25,
+        "near_term_refi_ratio": 0.2,
+        "operating_leverage_fixed_cost_share": 0.55,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.45,
+        "facility_ead_musd": 500.0,
+        "market_cap_musd": 290464.76,
+        "equity_vol_annual": 0.8769,
+        "risk_free_rate": 0.0488,
+        "market_data_as_of": "2026-12-11",
+        "xbrl_tags_used": {
+          "revenue": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "ebit": "us-gaap:OperatingIncomeLoss",
+          "da": "us-gaap:Depreciation",
+          "interest_expense": "us-gaap:InterestExpenseNonoperating",
+          "cash_taxes": "us-gaap:IncomeTaxesPaidNet",
+          "operating_cash_flow": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "total_capex": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "cash": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "short_term_investments": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+          "short_term_debt": "us-gaap:DebtCurrent",
+          "long_term_debt": "us-gaap:LongTermDebtNoncurrent",
+          "total_debt_reported": "us-gaap:LongTermDebt",
+          "current_assets": "us-gaap:AssetsCurrent",
+          "current_liabilities": "us-gaap:LiabilitiesCurrent",
+          "total_assets": "us-gaap:Assets",
+          "total_liabilities": "derived:Assets-StockholdersEquity",
+          "retained_earnings": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "book_equity": "us-gaap:StockholdersEquity",
+          "scheduled_principal_due": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths"
+        }
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "cik": "0001341439",
+        "sector": "Enterprise Cloud & AI Infrastructure",
+        "credit_tier": "Leveraged Investment Grade",
+        "is_manufacturing": false,
+        "fiscal_year": 2026,
+        "fiscal_period_end": "2026-05-31",
+        "filing_date": "2026-06-22",
+        "accession_number": "0001193125-26-277521",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+        "revenue": 67357.0,
+        "ebit": 20606.0,
+        "da": 7623.0,
+        "ebitda": 28229.0,
+        "interest_expense": 4599.0,
+        "cash_taxes": 3704.0,
+        "operating_cash_flow": 31977.0,
+        "total_capex": 55663.0,
+        "maintenance_capex": 5388.56,
+        "cash_and_st_investments": 31894.0,
+        "short_term_debt": 7199.0,
+        "long_term_debt": 122342.0,
+        "total_debt": 129541.0,
+        "current_assets": 46567.0,
+        "current_liabilities": 41764.0,
+        "total_assets": 261759.0,
+        "total_liabilities": 219251.0,
+        "retained_earnings": -4309.0,
+        "book_equity": 42508.0,
+        "scheduled_principal_due": 7210.0,
+        "floating_debt_ratio": 0.15,
+        "near_term_refi_ratio": 0.22,
+        "operating_leverage_fixed_cost_share": 0.5,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.45,
+        "facility_ead_musd": 500.0,
+        "market_cap_musd": 302978.87,
+        "equity_vol_annual": 0.6197,
+        "risk_free_rate": 0.0488,
+        "market_data_as_of": "2026-12-11",
+        "xbrl_tags_used": {
+          "revenue": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "ebit": "us-gaap:OperatingIncomeLoss",
+          "da": "us-gaap:Depreciation",
+          "interest_expense": "us-gaap:InterestExpense",
+          "cash_taxes": "us-gaap:IncomeTaxesPaidNet",
+          "operating_cash_flow": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "total_capex": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "cash": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "short_term_investments": "us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+          "short_term_debt": "us-gaap:DebtCurrent",
+          "long_term_debt": "derived:CombinedDebt-ShortTermDebt",
+          "total_debt_reported": "us-gaap:DebtLongtermAndShorttermCombinedAmount",
+          "current_assets": "us-gaap:AssetsCurrent",
+          "current_liabilities": "us-gaap:LiabilitiesCurrent",
+          "total_assets": "us-gaap:Assets",
+          "total_liabilities": "derived:Assets-StockholdersEquity",
+          "retained_earnings": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "book_equity": "us-gaap:StockholdersEquity",
+          "scheduled_principal_due": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths"
+        }
+      },
+      {
+        "ticker": "DAL",
+        "name": "Delta Air Lines, Inc.",
+        "cik": "0000027904",
+        "sector": "Aviation & Transport Infrastructure",
+        "credit_tier": "Cyclical Sub-IG / Crossover",
+        "is_manufacturing": false,
+        "fiscal_year": 2025,
+        "fiscal_period_end": "2025-12-31",
+        "filing_date": "2026-02-11",
+        "accession_number": "0000027904-26-000013",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/0000027904-26-000013-index.htm",
+        "revenue": 63364.0,
+        "ebit": 5822.0,
+        "da": 2443.0,
+        "ebitda": 8265.0,
+        "interest_expense": 850.0,
+        "cash_taxes": 1180.0,
+        "operating_cash_flow": 8342.0,
+        "total_capex": 4499.0,
+        "maintenance_capex": 3801.84,
+        "cash_and_st_investments": 4310.0,
+        "short_term_debt": 1372.0,
+        "long_term_debt": 11936.0,
+        "total_debt": 13308.0,
+        "current_assets": 10968.0,
+        "current_liabilities": 27624.0,
+        "total_assets": 81317.0,
+        "total_liabilities": 60464.0,
+        "retained_earnings": 13343.0,
+        "book_equity": 20853.0,
+        "scheduled_principal_due": 1367.0,
+        "floating_debt_ratio": 0.3,
+        "near_term_refi_ratio": 0.25,
+        "operating_leverage_fixed_cost_share": 0.48,
+        "seniority": "Senior Secured (Aircraft / Slots)",
+        "base_lgd": 0.35,
+        "facility_ead_musd": 500.0,
+        "market_cap_musd": 56304.14,
+        "equity_vol_annual": 0.3941,
+        "risk_free_rate": 0.0488,
+        "market_data_as_of": "2026-12-11",
+        "xbrl_tags_used": {
+          "revenue": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "ebit": "us-gaap:OperatingIncomeLoss",
+          "da": "us-gaap:DepreciationDepletionAndAmortization",
+          "interest_expense": "us-gaap:InterestPaidNet",
+          "cash_taxes": "us-gaap:IncomeTaxExpenseBenefit",
+          "operating_cash_flow": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "total_capex": "us-gaap:PaymentsToAcquireProductiveAssets",
+          "cash": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "short_term_investments": "fallback_zero",
+          "short_term_debt": "us-gaap:LongTermDebtCurrent",
+          "long_term_debt": "us-gaap:LongTermDebtNoncurrent",
+          "total_debt_reported": "us-gaap:LongTermDebt",
+          "current_assets": "us-gaap:AssetsCurrent",
+          "current_liabilities": "us-gaap:LiabilitiesCurrent",
+          "total_assets": "us-gaap:Assets",
+          "total_liabilities": "derived:Assets-StockholdersEquity",
+          "retained_earnings": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "book_equity": "us-gaap:StockholdersEquity",
+          "scheduled_principal_due": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths"
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "cik": "0000789019",
+        "sector": "Hyperscale Cloud & Software",
+        "credit_tier": "Fortress AAA Benchmark",
+        "is_manufacturing": false,
+        "fiscal_year": 2026,
+        "fiscal_period_end": "2026-06-30",
+        "filing_date": "2026-07-29",
+        "accession_number": "0001193125-26-323660",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+        "revenue": 331839.0,
+        "ebit": 155237.0,
+        "da": 34300.0,
+        "ebitda": 189537.0,
+        "interest_expense": 3051.0,
+        "cash_taxes": 21188.0,
+        "operating_cash_flow": 182935.0,
+        "total_capex": 115948.0,
+        "maintenance_capex": 16591.95,
+        "cash_and_st_investments": 76843.0,
+        "short_term_debt": 9227.0,
+        "long_term_debt": 31067.0,
+        "total_debt": 40294.0,
+        "current_assets": 207710.0,
+        "current_liabilities": 168825.0,
+        "total_assets": 758376.0,
+        "total_liabilities": 315989.0,
+        "retained_earnings": 328265.0,
+        "book_equity": 442387.0,
+        "scheduled_principal_due": 9250.0,
+        "floating_debt_ratio": 0.1,
+        "near_term_refi_ratio": 0.12,
+        "operating_leverage_fixed_cost_share": 0.45,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.4,
+        "facility_ead_musd": 500.0,
+        "market_cap_musd": 3266857.27,
+        "equity_vol_annual": 0.3436,
+        "risk_free_rate": 0.0488,
+        "market_data_as_of": "2026-12-11",
+        "xbrl_tags_used": {
+          "revenue": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "ebit": "us-gaap:OperatingIncomeLoss",
+          "da": "us-gaap:Depreciation",
+          "interest_expense": "us-gaap:InterestExpenseNonoperating",
+          "cash_taxes": "us-gaap:IncomeTaxesPaidNet",
+          "operating_cash_flow": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "total_capex": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "cash": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "short_term_investments": "us-gaap:ShortTermInvestments",
+          "short_term_debt": "us-gaap:LongTermDebtCurrent",
+          "long_term_debt": "us-gaap:LongTermDebtNoncurrent",
+          "total_debt_reported": "us-gaap:LongTermDebt",
+          "current_assets": "us-gaap:AssetsCurrent",
+          "current_liabilities": "us-gaap:LiabilitiesCurrent",
+          "total_assets": "us-gaap:Assets",
+          "total_liabilities": "us-gaap:Liabilities",
+          "retained_earnings": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "book_equity": "us-gaap:StockholdersEquity",
+          "scheduled_principal_due": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths"
+        }
+      }
+    ],
+    "scenario_results": [
+      {
+        "spread": {
+          "ticker": "INTC",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "revenue": 52853.0,
+          "ebitda": 8543.0,
+          "ebit": -2214.0,
+          "cash_taxes": 2299.0,
+          "maintenance_capex": 6342.36,
+          "delta_working_capital": 0.0,
+          "cfads": -98.36,
+          "total_debt": 46585.0,
+          "cash_and_st_investments": 37416.0,
+          "net_debt": 9169.0,
+          "interest_expense": 1091.0,
+          "scheduled_principal_due": 2500.0,
+          "total_debt_service": 3591.0,
+          "ebitda_margin_pct": 16.16,
+          "icr_ebitda": 7.83,
+          "icr_ebit": -2.03,
+          "gross_debt_to_ebitda": 5.45,
+          "net_debt_to_ebitda": 1.07,
+          "dscr": -0.03,
+          "current_ratio": 2.02,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "DSCR -0.03x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "INTC",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "altman_model": "Altman Z (Manufacturing)",
+          "altman_z_score": 2.49,
+          "altman_zone": "Grey",
+          "altman_implied_pd": 0.010136,
+          "default_point_musd": 24542.0,
+          "implied_asset_value_musd": 313825.86,
+          "implied_asset_vol": 0.8118,
+          "merton_dd": 2.79,
+          "merton_raw_pd": 0.002605477,
+          "merton_pd": 0.002605,
+          "blended_pd": 0.034474,
+          "lgd": 0.45,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 7.757,
+          "expected_loss_bps": 155.1,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "INTC",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "revenue": 52853.0,
+          "ebitda": 8543.0,
+          "ebit": -2214.0,
+          "cash_taxes": 2299.0,
+          "maintenance_capex": 6342.36,
+          "delta_working_capital": 0.0,
+          "cfads": -98.36,
+          "total_debt": 46585.0,
+          "cash_and_st_investments": 37416.0,
+          "net_debt": 9169.0,
+          "interest_expense": 1510.26,
+          "scheduled_principal_due": 2500.0,
+          "total_debt_service": 4010.26,
+          "ebitda_margin_pct": 16.16,
+          "icr_ebitda": 5.66,
+          "icr_ebit": -1.47,
+          "gross_debt_to_ebitda": 5.45,
+          "net_debt_to_ebitda": 1.07,
+          "dscr": -0.02,
+          "current_ratio": 2.02,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "DSCR -0.02x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "INTC",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z (Manufacturing)",
+          "altman_z_score": 2.31,
+          "altman_zone": "Grey",
+          "altman_implied_pd": 0.01302,
+          "default_point_musd": 24542.0,
+          "implied_asset_value_musd": 285581.53,
+          "implied_asset_vol": 0.8767,
+          "merton_dd": 2.44,
+          "merton_raw_pd": 0.00735467,
+          "merton_pd": 0.007355,
+          "blended_pd": 0.038224,
+          "lgd": 0.47,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 8.983,
+          "expected_loss_bps": 179.7,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "INTC",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "revenue": 42282.4,
+          "ebitda": 1960.3,
+          "ebit": -8796.7,
+          "cash_taxes": 1839.2,
+          "maintenance_capex": 6342.36,
+          "delta_working_capital": 0.0,
+          "cfads": -6221.26,
+          "total_debt": 46585.0,
+          "cash_and_st_investments": 37416.0,
+          "net_debt": 9169.0,
+          "interest_expense": 1510.26,
+          "scheduled_principal_due": 2500.0,
+          "total_debt_service": 4010.26,
+          "ebitda_margin_pct": 4.64,
+          "icr_ebitda": 1.3,
+          "icr_ebit": -5.82,
+          "gross_debt_to_ebitda": 23.76,
+          "net_debt_to_ebitda": 4.68,
+          "dscr": -1.55,
+          "current_ratio": 2.02,
+          "breach_icr": true,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "ICR 1.30x < 3.0x",
+            "Net Lev 4.68x > 4.0x",
+            "DSCR -1.55x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "INTC",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z (Manufacturing)",
+          "altman_z_score": 1.42,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.039904,
+          "default_point_musd": 24542.0,
+          "implied_asset_value_musd": 172702.12,
+          "implied_asset_vol": 1.0553,
+          "merton_dd": 1.39,
+          "merton_raw_pd": 0.08279137,
+          "merton_pd": 0.082791,
+          "blended_pd": 0.116292,
+          "lgd": 0.5,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 29.073,
+          "expected_loss_bps": 581.5,
+          "ifrs9_stage": "Stage 3 (Credit-Impaired)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "INTC",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "revenue": 31711.8,
+          "ebitda": -4622.4,
+          "ebit": -15379.4,
+          "cash_taxes": 1379.4,
+          "maintenance_capex": 6342.36,
+          "delta_working_capital": 0.0,
+          "cfads": -12344.16,
+          "total_debt": 46585.0,
+          "cash_and_st_investments": 37416.0,
+          "net_debt": 9169.0,
+          "interest_expense": 1510.26,
+          "scheduled_principal_due": 2500.0,
+          "total_debt_service": 4010.26,
+          "ebitda_margin_pct": -14.58,
+          "icr_ebitda": -3.06,
+          "icr_ebit": -10.18,
+          "gross_debt_to_ebitda": null,
+          "net_debt_to_ebitda": null,
+          "dscr": -3.08,
+          "current_ratio": 2.02,
+          "breach_icr": true,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "ICR -3.06x < 3.0x",
+            "Net Lev NM (EBITDA<=0) > 4.0x",
+            "DSCR -3.08x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "INTC",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z (Manufacturing)",
+          "altman_z_score": 0.89,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.068274,
+          "default_point_musd": 24542.0,
+          "implied_asset_value_musd": 119253.83,
+          "implied_asset_vol": 1.2339,
+          "merton_dd": 0.72,
+          "merton_raw_pd": 0.2357418,
+          "merton_pd": 0.235742,
+          "blended_pd": 0.220381,
+          "lgd": 0.55,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 60.605,
+          "expected_loss_bps": 1212.1,
+          "ifrs9_stage": "Stage 3 (Credit-Impaired)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "ORCL",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "revenue": 67357.0,
+          "ebitda": 28229.0,
+          "ebit": 20606.0,
+          "cash_taxes": 3704.0,
+          "maintenance_capex": 5388.56,
+          "delta_working_capital": 0.0,
+          "cfads": 19136.44,
+          "total_debt": 129541.0,
+          "cash_and_st_investments": 31894.0,
+          "net_debt": 97647.0,
+          "interest_expense": 4599.0,
+          "scheduled_principal_due": 7210.0,
+          "total_debt_service": 11809.0,
+          "ebitda_margin_pct": 41.91,
+          "icr_ebitda": 6.14,
+          "icr_ebit": 4.48,
+          "gross_debt_to_ebitda": 4.59,
+          "net_debt_to_ebitda": 3.46,
+          "dscr": 1.62,
+          "current_ratio": 1.12,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "ORCL",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 1.09,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.05658,
+          "default_point_musd": 68370.0,
+          "implied_asset_value_musd": 368085.75,
+          "implied_asset_vol": 0.5102,
+          "merton_dd": 3.14,
+          "merton_raw_pd": 0.0008437899,
+          "merton_pd": 0.000844,
+          "blended_pd": 0.025925,
+          "lgd": 0.45,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 5.833,
+          "expected_loss_bps": 116.7,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "ORCL",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "revenue": 67357.0,
+          "ebitda": 28229.0,
+          "ebit": 20606.0,
+          "cash_taxes": 3482.18,
+          "maintenance_capex": 5388.56,
+          "delta_working_capital": 0.0,
+          "cfads": 19358.26,
+          "total_debt": 129541.0,
+          "cash_and_st_investments": 31894.0,
+          "net_debt": 97647.0,
+          "interest_expense": 5557.6,
+          "scheduled_principal_due": 7210.0,
+          "total_debt_service": 12767.6,
+          "ebitda_margin_pct": 41.91,
+          "icr_ebitda": 5.08,
+          "icr_ebit": 3.71,
+          "gross_debt_to_ebitda": 4.59,
+          "net_debt_to_ebitda": 3.46,
+          "dscr": 1.52,
+          "current_ratio": 1.12,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "ORCL",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.99,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.062327,
+          "default_point_musd": 68370.0,
+          "implied_asset_value_musd": 334958.03,
+          "implied_asset_vol": 0.551,
+          "merton_dd": 2.73,
+          "merton_raw_pd": 0.003132891,
+          "merton_pd": 0.003133,
+          "blended_pd": 0.02977,
+          "lgd": 0.47,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 6.996,
+          "expected_loss_bps": 139.9,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "ORCL",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "revenue": 53885.6,
+          "ebitda": 18670.4,
+          "ebit": 11047.4,
+          "cash_taxes": 1270.33,
+          "maintenance_capex": 5388.56,
+          "delta_working_capital": 0.0,
+          "cfads": 12011.51,
+          "total_debt": 129541.0,
+          "cash_and_st_investments": 31894.0,
+          "net_debt": 97647.0,
+          "interest_expense": 5557.6,
+          "scheduled_principal_due": 7210.0,
+          "total_debt_service": 12767.6,
+          "ebitda_margin_pct": 34.65,
+          "icr_ebitda": 3.36,
+          "icr_ebit": 1.99,
+          "gross_debt_to_ebitda": 6.94,
+          "net_debt_to_ebitda": 5.23,
+          "dscr": 0.94,
+          "current_ratio": 1.12,
+          "breach_icr": false,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "Net Lev 5.23x > 4.0x",
+            "DSCR 0.94x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "ORCL",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.66,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.082983,
+          "default_point_musd": 68370.0,
+          "implied_asset_value_musd": 258207.28,
+          "implied_asset_vol": 0.6632,
+          "merton_dd": 1.78,
+          "merton_raw_pd": 0.03788307,
+          "merton_pd": 0.037883,
+          "blended_pd": 0.071138,
+          "lgd": 0.5,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 17.785,
+          "expected_loss_bps": 355.7,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "ORCL",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "revenue": 40414.2,
+          "ebitda": 9111.8,
+          "ebit": 1488.8,
+          "cash_taxes": 0.0,
+          "maintenance_capex": 5388.56,
+          "delta_working_capital": 0.0,
+          "cfads": 3723.24,
+          "total_debt": 129541.0,
+          "cash_and_st_investments": 31894.0,
+          "net_debt": 97647.0,
+          "interest_expense": 5557.6,
+          "scheduled_principal_due": 7210.0,
+          "total_debt_service": 12767.6,
+          "ebitda_margin_pct": 22.55,
+          "icr_ebitda": 1.64,
+          "icr_ebit": 0.27,
+          "gross_debt_to_ebitda": 14.22,
+          "net_debt_to_ebitda": 10.72,
+          "dscr": 0.29,
+          "current_ratio": 1.12,
+          "breach_icr": true,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "ICR 1.64x < 3.0x",
+            "Net Lev 10.72x > 4.0x",
+            "DSCR 0.29x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "ORCL",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.31,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.105792,
+          "default_point_musd": 68370.0,
+          "implied_asset_value_musd": 181456.53,
+          "implied_asset_vol": 0.7754,
+          "merton_dd": 0.96,
+          "merton_raw_pd": 0.1685876,
+          "merton_pd": 0.168588,
+          "blended_pd": 0.16369,
+          "lgd": 0.55,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 45.015,
+          "expected_loss_bps": 900.3,
+          "ifrs9_stage": "Stage 3 (Credit-Impaired)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "DAL",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "revenue": 63364.0,
+          "ebitda": 8265.0,
+          "ebit": 5822.0,
+          "cash_taxes": 1180.0,
+          "maintenance_capex": 3801.84,
+          "delta_working_capital": 0.0,
+          "cfads": 3283.16,
+          "total_debt": 13308.0,
+          "cash_and_st_investments": 4310.0,
+          "net_debt": 8998.0,
+          "interest_expense": 850.0,
+          "scheduled_principal_due": 1367.0,
+          "total_debt_service": 2217.0,
+          "ebitda_margin_pct": 13.04,
+          "icr_ebitda": 9.72,
+          "icr_ebit": 6.85,
+          "gross_debt_to_ebitda": 1.61,
+          "net_debt_to_ebitda": 1.09,
+          "dscr": 1.48,
+          "current_ratio": 0.4,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "DAL",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.78,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.075199,
+          "default_point_musd": 7340.0,
+          "implied_asset_value_musd": 63294.55,
+          "implied_asset_vol": 0.3506,
+          "merton_dd": 6.11,
+          "merton_raw_pd": 4.999559e-10,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.033895,
+          "lgd": 0.35,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 5.932,
+          "expected_loss_bps": 118.6,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "DAL",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "revenue": 63364.0,
+          "ebitda": 8265.0,
+          "ebit": 5822.0,
+          "cash_taxes": 1145.26,
+          "maintenance_capex": 3801.84,
+          "delta_working_capital": 0.0,
+          "cfads": 3317.9,
+          "total_debt": 13308.0,
+          "cash_and_st_investments": 4310.0,
+          "net_debt": 8998.0,
+          "interest_expense": 996.39,
+          "scheduled_principal_due": 1367.0,
+          "total_debt_service": 2363.39,
+          "ebitda_margin_pct": 13.04,
+          "icr_ebitda": 8.29,
+          "icr_ebit": 5.84,
+          "gross_debt_to_ebitda": 1.61,
+          "net_debt_to_ebitda": 1.09,
+          "dscr": 1.4,
+          "current_ratio": 0.4,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "DAL",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.72,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.079033,
+          "default_point_musd": 7340.0,
+          "implied_asset_value_musd": 57598.04,
+          "implied_asset_vol": 0.3786,
+          "merton_dd": 5.43,
+          "merton_raw_pd": 2.761412e-08,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.03562,
+          "lgd": 0.37,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 6.59,
+          "expected_loss_bps": 131.8,
+          "ifrs9_stage": "Stage 2 (Lifetime ECL / SICR)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "DAL",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "revenue": 50691.2,
+          "ebitda": 1322.5,
+          "ebit": -1120.5,
+          "cash_taxes": 0.0,
+          "maintenance_capex": 3801.84,
+          "delta_working_capital": 0.0,
+          "cfads": -2479.34,
+          "total_debt": 13308.0,
+          "cash_and_st_investments": 4310.0,
+          "net_debt": 8998.0,
+          "interest_expense": 996.39,
+          "scheduled_principal_due": 1367.0,
+          "total_debt_service": 2363.39,
+          "ebitda_margin_pct": 2.61,
+          "icr_ebitda": 1.33,
+          "icr_ebit": -1.12,
+          "gross_debt_to_ebitda": 10.06,
+          "net_debt_to_ebitda": 6.8,
+          "dscr": -1.05,
+          "current_ratio": 0.4,
+          "breach_icr": true,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "ICR 1.33x < 3.0x",
+            "Net Lev 6.80x > 4.0x",
+            "DSCR -1.05x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "DAL",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 0.16,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.114817,
+          "default_point_musd": 7340.0,
+          "implied_asset_value_musd": 33293.2,
+          "implied_asset_vol": 0.4557,
+          "merton_dd": 3.24,
+          "merton_raw_pd": 0.0005960804,
+          "merton_pd": 0.000596,
+          "blended_pd": 0.096795,
+          "lgd": 0.4,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 19.359,
+          "expected_loss_bps": 387.2,
+          "ifrs9_stage": "Stage 3 (Credit-Impaired)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "DAL",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "revenue": 38018.4,
+          "ebitda": -5620.01,
+          "ebit": -8063.01,
+          "cash_taxes": 0.0,
+          "maintenance_capex": 3801.84,
+          "delta_working_capital": 0.0,
+          "cfads": -9421.85,
+          "total_debt": 13308.0,
+          "cash_and_st_investments": 4310.0,
+          "net_debt": 8998.0,
+          "interest_expense": 996.39,
+          "scheduled_principal_due": 1367.0,
+          "total_debt_service": 2363.39,
+          "ebitda_margin_pct": -14.78,
+          "icr_ebitda": -5.64,
+          "icr_ebit": -8.09,
+          "gross_debt_to_ebitda": null,
+          "net_debt_to_ebitda": null,
+          "dscr": -3.99,
+          "current_ratio": 0.4,
+          "breach_icr": true,
+          "breach_leverage": true,
+          "breach_dscr": true,
+          "covenant_status": "BREACH",
+          "breach_flags": [
+            "ICR -5.64x < 3.0x",
+            "Net Lev NM (EBITDA<=0) > 4.0x",
+            "DSCR -3.99x < 1.20x"
+          ]
+        },
+        "default_risk": {
+          "ticker": "DAL",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": -0.33,
+          "altman_zone": "Distress",
+          "altman_implied_pd": 0.14087,
+          "default_point_musd": 7340.0,
+          "implied_asset_value_musd": 24051.93,
+          "implied_asset_vol": 0.5329,
+          "merton_dd": 2.09,
+          "merton_raw_pd": 0.01830942,
+          "merton_pd": 0.018309,
+          "blended_pd": 0.133462,
+          "lgd": 0.45,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 30.029,
+          "expected_loss_bps": 600.6,
+          "ifrs9_stage": "Stage 3 (Credit-Impaired)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "MSFT",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "revenue": 331839.0,
+          "ebitda": 189537.0,
+          "ebit": 155237.0,
+          "cash_taxes": 21188.0,
+          "maintenance_capex": 16591.95,
+          "delta_working_capital": 0.0,
+          "cfads": 151757.05,
+          "total_debt": 40294.0,
+          "cash_and_st_investments": 76843.0,
+          "net_debt": -36549.0,
+          "interest_expense": 3051.0,
+          "scheduled_principal_due": 9250.0,
+          "total_debt_service": 12301.0,
+          "ebitda_margin_pct": 57.12,
+          "icr_ebitda": 62.12,
+          "icr_ebit": 50.88,
+          "gross_debt_to_ebitda": 0.21,
+          "net_debt_to_ebitda": -0.19,
+          "dscr": 12.34,
+          "current_ratio": 1.23,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "MSFT",
+          "scenario_name": "Base Case",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 0.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 7.55,
+          "altman_zone": "Safe",
+          "altman_implied_pd": 0.0003,
+          "default_point_musd": 24760.5,
+          "implied_asset_value_musd": 3290438.47,
+          "implied_asset_vol": 0.3411,
+          "merton_dd": 14.31,
+          "merton_raw_pd": 1.011083e-46,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.0003,
+          "lgd": 0.4,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 0.06,
+          "expected_loss_bps": 1.2,
+          "ifrs9_stage": "Stage 1 (12M ECL)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "MSFT",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "revenue": 331839.0,
+          "ebitda": 189537.0,
+          "ebit": 155237.0,
+          "cash_taxes": 21161.41,
+          "maintenance_capex": 16591.95,
+          "delta_working_capital": 0.0,
+          "cfads": 151783.64,
+          "total_debt": 40294.0,
+          "cash_and_st_investments": 76843.0,
+          "net_debt": -36549.0,
+          "interest_expense": 3228.29,
+          "scheduled_principal_due": 9250.0,
+          "total_debt_service": 12478.29,
+          "ebitda_margin_pct": 57.12,
+          "icr_ebitda": 58.71,
+          "icr_ebit": 48.09,
+          "gross_debt_to_ebitda": 0.21,
+          "net_debt_to_ebitda": -0.19,
+          "dscr": 12.16,
+          "current_ratio": 1.23,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "MSFT",
+          "scenario_name": "Rate Shock (+200 bps)",
+          "revenue_shock_pct": 0.0,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 6.98,
+          "altman_zone": "Safe",
+          "altman_implied_pd": 0.0003,
+          "default_point_musd": 24760.5,
+          "implied_asset_value_musd": 2994299.0,
+          "implied_asset_vol": 0.3684,
+          "merton_dd": 13.02,
+          "merton_raw_pd": 4.843311e-39,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.0003,
+          "lgd": 0.42,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 0.063,
+          "expected_loss_bps": 1.3,
+          "ifrs9_stage": "Stage 1 (12M ECL)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "MSFT",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "revenue": 265471.2,
+          "ebitda": 138822.42,
+          "ebit": 104522.42,
+          "cash_taxes": 13554.22,
+          "maintenance_capex": 16591.95,
+          "delta_working_capital": 0.0,
+          "cfads": 108676.25,
+          "total_debt": 40294.0,
+          "cash_and_st_investments": 76843.0,
+          "net_debt": -36549.0,
+          "interest_expense": 3228.29,
+          "scheduled_principal_due": 9250.0,
+          "total_debt_service": 12478.29,
+          "ebitda_margin_pct": 52.29,
+          "icr_ebitda": 43.0,
+          "icr_ebit": 32.38,
+          "gross_debt_to_ebitda": 0.29,
+          "net_debt_to_ebitda": -0.26,
+          "dscr": 8.71,
+          "current_ratio": 1.23,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "MSFT",
+          "scenario_name": "Moderate Stress (-20% Rev, +200 bps)",
+          "revenue_shock_pct": -0.2,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 5.61,
+          "altman_zone": "Safe",
+          "altman_implied_pd": 0.0003,
+          "default_point_musd": 24760.5,
+          "implied_asset_value_musd": 2390010.62,
+          "implied_asset_vol": 0.4435,
+          "merton_dd": 10.24,
+          "merton_raw_pd": 6.709728e-25,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.0003,
+          "lgd": 0.45,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 0.068,
+          "expected_loss_bps": 1.4,
+          "ifrs9_stage": "Stage 1 (12M ECL)"
+        }
+      },
+      {
+        "spread": {
+          "ticker": "MSFT",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "revenue": 199103.4,
+          "ebitda": 88107.84,
+          "ebit": 53807.84,
+          "cash_taxes": 5947.03,
+          "maintenance_capex": 16591.95,
+          "delta_working_capital": 0.0,
+          "cfads": 65568.86,
+          "total_debt": 40294.0,
+          "cash_and_st_investments": 76843.0,
+          "net_debt": -36549.0,
+          "interest_expense": 3228.29,
+          "scheduled_principal_due": 9250.0,
+          "total_debt_service": 12478.29,
+          "ebitda_margin_pct": 44.25,
+          "icr_ebitda": 27.29,
+          "icr_ebit": 16.67,
+          "gross_debt_to_ebitda": 0.46,
+          "net_debt_to_ebitda": -0.41,
+          "dscr": 5.25,
+          "current_ratio": 1.23,
+          "breach_icr": false,
+          "breach_leverage": false,
+          "breach_dscr": false,
+          "covenant_status": "PASS",
+          "breach_flags": []
+        },
+        "default_risk": {
+          "ticker": "MSFT",
+          "scenario_name": "Severe Stress (-40% Rev, +200 bps)",
+          "revenue_shock_pct": -0.4,
+          "rate_shock_bps": 200.0,
+          "altman_model": "Altman Z-Public (Ex-Turnover)",
+          "altman_z_score": 4.25,
+          "altman_zone": "Safe",
+          "altman_implied_pd": 0.000844,
+          "default_point_musd": 24760.5,
+          "implied_asset_value_musd": 1785722.24,
+          "implied_asset_vol": 0.5185,
+          "merton_dd": 8.12,
+          "merton_raw_pd": 2.249527e-16,
+          "merton_pd": 0.0001,
+          "blended_pd": 0.000435,
+          "lgd": 0.5,
+          "ead_musd": 500.0,
+          "expected_loss_musd": 0.109,
+          "expected_loss_bps": 2.2,
+          "ifrs9_stage": "Stage 1 (12M ECL)"
+        }
+      }
+    ]
+  },
+  "market_module": {
+    "portfolio_meta": {
+      "generated_at_utc": "2026-12-12T10:51:07.657102+00:00",
+      "start_date": "2019-01-02",
+      "end_date": "2026-12-11",
+      "trading_days": 1998,
+      "portfolio_notional_usd": 10000000.0,
+      "assets": {
+        "SPY": {
+          "name": "SPDR S&P 500 ETF",
+          "region": "US",
+          "asset_class": "Equity",
+          "weight": 0.25
+        },
+        "QQQ": {
+          "name": "Invesco QQQ Trust (Nasdaq-100)",
+          "region": "US",
+          "asset_class": "Tech Equity",
+          "weight": 0.15
+        },
+        "EWH": {
+          "name": "iShares MSCI Hong Kong ETF",
+          "region": "APAC (HK)",
+          "asset_class": "Equity",
+          "weight": 0.1
+        },
+        "EWS": {
+          "name": "iShares MSCI Singapore ETF",
+          "region": "APAC (SG)",
+          "asset_class": "Equity",
+          "weight": 0.1
+        },
+        "TLT": {
+          "name": "iShares 20+ Year Treasury Bond ETF",
+          "region": "US",
+          "asset_class": "Long-Duration Rates",
+          "weight": 0.2
+        },
+        "LQD": {
+          "name": "iShares iBoxx $ IG Corporate Bond ETF",
+          "region": "US",
+          "asset_class": "IG Credit",
+          "weight": 0.1
+        },
+        "GLD": {
+          "name": "SPDR Gold Shares",
+          "region": "Global",
+          "asset_class": "Macro Hedge",
+          "weight": 0.1
+        }
+      }
+    },
+    "var_analysis": {
+      "sample_start": "2019-01-03",
+      "sample_end": "2026-12-11",
+      "observations": 1997,
+      "notional_usd": 10000000.0,
+      "mc_paths": 10000,
+      "seed": 42,
+      "portfolio_stats": {
+        "daily_mean_pct": 0.0409,
+        "daily_vol_pct": 0.7763,
+        "annualized_return_pct": 10.03,
+        "annualized_vol_pct": 12.32,
+        "sharpe_ratio_rf3pct": 0.57,
+        "skewness": -0.228,
+        "excess_kurtosis": 9.29,
+        "worst_day_date": "2020-03-12",
+        "worst_day_pct": -6.19,
+        "best_day_date": "2025-04-09",
+        "best_day_pct": 6.47
+      },
+      "var_table": [
+        {
+          "method": "Historical",
+          "confidence_level": 0.95,
+          "var_1d_pct": 1.1574,
+          "cvar_1d_pct": 1.8,
+          "var_1d_usd": 115741.02,
+          "cvar_1d_usd": 180003.15,
+          "var_10d_usd": 366005.25,
+          "cvar_10d_usd": 569219.94
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.95,
+          "var_1d_pct": 1.236,
+          "cvar_1d_pct": 1.5604,
+          "var_1d_usd": 123602.48,
+          "cvar_1d_usd": 156042.53,
+          "var_10d_usd": 390865.36,
+          "cvar_10d_usd": 493449.79
+        },
+        {
+          "method": "Monte Carlo (10k Cholesky)",
+          "confidence_level": 0.95,
+          "var_1d_pct": 1.2494,
+          "cvar_1d_pct": 1.601,
+          "var_1d_usd": 124937.22,
+          "cvar_1d_usd": 160095.6,
+          "var_10d_usd": 395086.17,
+          "cvar_10d_usd": 506266.75
+        },
+        {
+          "method": "Monte Carlo (10k Student-t df=5)",
+          "confidence_level": 0.95,
+          "var_1d_pct": 1.1741,
+          "cvar_1d_pct": 1.7517,
+          "var_1d_usd": 117405.83,
+          "cvar_1d_usd": 175174.14,
+          "var_10d_usd": 371269.84,
+          "cvar_10d_usd": 553949.27
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.99,
+          "var_1d_pct": 2.0148,
+          "cvar_1d_pct": 3.0989,
+          "var_1d_usd": 201481.72,
+          "cvar_1d_usd": 309889.65,
+          "var_10d_usd": 637141.13,
+          "cvar_10d_usd": 979957.11
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.99,
+          "var_1d_pct": 1.7651,
+          "cvar_1d_pct": 2.0282,
+          "var_1d_usd": 176509.55,
+          "cvar_1d_usd": 202817.07,
+          "var_10d_usd": 558172.2,
+          "cvar_10d_usd": 641363.89
+        },
+        {
+          "method": "Monte Carlo (10k Cholesky)",
+          "confidence_level": 0.99,
+          "var_1d_pct": 1.8051,
+          "cvar_1d_pct": 2.0479,
+          "var_1d_usd": 180509.27,
+          "cvar_1d_usd": 204787.52,
+          "var_10d_usd": 570820.43,
+          "cvar_10d_usd": 647594.99
+        },
+        {
+          "method": "Monte Carlo (10k Student-t df=5)",
+          "confidence_level": 0.99,
+          "var_1d_pct": 2.0261,
+          "cvar_1d_pct": 2.8495,
+          "var_1d_usd": 202611.64,
+          "cvar_1d_usd": 284945.02,
+          "var_10d_usd": 640714.27,
+          "cvar_10d_usd": 901075.26
+        }
+      ],
+      "risk_contributions": [
+        {
+          "ticker": "SPY",
+          "weight_pct": 25.0,
+          "annual_vol_pct": 19.33,
+          "risk_contribution_pct": 34.75
+        },
+        {
+          "ticker": "QQQ",
+          "weight_pct": 15.0,
+          "annual_vol_pct": 24.24,
+          "risk_contribution_pct": 25.73
+        },
+        {
+          "ticker": "EWH",
+          "weight_pct": 10.0,
+          "annual_vol_pct": 20.86,
+          "risk_contribution_pct": 10.99
+        },
+        {
+          "ticker": "EWS",
+          "weight_pct": 10.0,
+          "annual_vol_pct": 18.98,
+          "risk_contribution_pct": 11.82
+        },
+        {
+          "ticker": "TLT",
+          "weight_pct": 20.0,
+          "annual_vol_pct": 15.85,
+          "risk_contribution_pct": 6.19
+        },
+        {
+          "ticker": "LQD",
+          "weight_pct": 10.0,
+          "annual_vol_pct": 9.54,
+          "risk_contribution_pct": 4.63
+        },
+        {
+          "ticker": "GLD",
+          "weight_pct": 10.0,
+          "annual_vol_pct": 18.13,
+          "risk_contribution_pct": 5.89
+        }
+      ],
+      "return_histogram": [
+        {
+          "bin_center_pct": -6.048,
+          "count": 1
+        },
+        {
+          "bin_center_pct": -5.766,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -5.485,
+          "count": 1
+        },
+        {
+          "bin_center_pct": -5.204,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -4.923,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -4.641,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -4.36,
+          "count": 1
+        },
+        {
+          "bin_center_pct": -4.079,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -3.798,
+          "count": 3
+        },
+        {
+          "bin_center_pct": -3.516,
+          "count": 0
+        },
+        {
+          "bin_center_pct": -3.235,
+          "count": 1
+        },
+        {
+          "bin_center_pct": -2.954,
+          "count": 2
+        },
+        {
+          "bin_center_pct": -2.673,
+          "count": 3
+        },
+        {
+          "bin_center_pct": -2.391,
+          "count": 5
+        },
+        {
+          "bin_center_pct": -2.11,
+          "count": 6
+        },
+        {
+          "bin_center_pct": -1.829,
+          "count": 13
+        },
+        {
+          "bin_center_pct": -1.548,
+          "count": 27
+        },
+        {
+          "bin_center_pct": -1.266,
+          "count": 44
+        },
+        {
+          "bin_center_pct": -0.985,
+          "count": 80
+        },
+        {
+          "bin_center_pct": -0.704,
+          "count": 140
+        },
+        {
+          "bin_center_pct": -0.423,
+          "count": 238
+        },
+        {
+          "bin_center_pct": -0.141,
+          "count": 317
+        },
+        {
+          "bin_center_pct": 0.14,
+          "count": 438
+        },
+        {
+          "bin_center_pct": 0.421,
+          "count": 279
+        },
+        {
+          "bin_center_pct": 0.702,
+          "count": 199
+        },
+        {
+          "bin_center_pct": 0.984,
+          "count": 89
+        },
+        {
+          "bin_center_pct": 1.265,
+          "count": 53
+        },
+        {
+          "bin_center_pct": 1.546,
+          "count": 32
+        },
+        {
+          "bin_center_pct": 1.827,
+          "count": 13
+        },
+        {
+          "bin_center_pct": 2.109,
+          "count": 2
+        },
+        {
+          "bin_center_pct": 2.39,
+          "count": 2
+        },
+        {
+          "bin_center_pct": 2.671,
+          "count": 1
+        },
+        {
+          "bin_center_pct": 2.952,
+          "count": 1
+        },
+        {
+          "bin_center_pct": 3.234,
+          "count": 1
+        },
+        {
+          "bin_center_pct": 3.515,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 3.796,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 4.077,
+          "count": 2
+        },
+        {
+          "bin_center_pct": 4.359,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 4.64,
+          "count": 1
+        },
+        {
+          "bin_center_pct": 4.921,
+          "count": 1
+        },
+        {
+          "bin_center_pct": 5.202,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 5.484,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 5.765,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 6.046,
+          "count": 0
+        },
+        {
+          "bin_center_pct": 6.327,
+          "count": 1
+        }
+      ]
+    },
+    "backtest": {
+      "window_days": 250,
+      "backtest_start": "2019-12-31",
+      "backtest_end": "2026-12-11",
+      "total_test_days": 1747,
+      "kupiec_table": [
+        {
+          "method": "Historical",
+          "confidence_level": 0.95,
+          "regime": "Full Out-of-Sample (2020-2026)",
+          "observations": 1747,
+          "exceptions": 106,
+          "expected_exceptions": 87.35,
+          "exception_rate_pct": 6.07,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 3.936,
+          "p_value": 0.0473,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.95,
+          "regime": "Full Out-of-Sample (2020-2026)",
+          "observations": 1747,
+          "exceptions": 99,
+          "expected_exceptions": 87.35,
+          "exception_rate_pct": 5.67,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 1.571,
+          "p_value": 0.2101,
+          "reject_h0_at_5pct": false,
+          "model_verdict": "PASS (Calibrated)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.99,
+          "regime": "Full Out-of-Sample (2020-2026)",
+          "observations": 1747,
+          "exceptions": 29,
+          "expected_exceptions": 17.47,
+          "exception_rate_pct": 1.66,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 6.412,
+          "p_value": 0.0113,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "Yellow (5-9 / 250d)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.99,
+          "regime": "Full Out-of-Sample (2020-2026)",
+          "observations": 1747,
+          "exceptions": 46,
+          "expected_exceptions": 17.47,
+          "exception_rate_pct": 2.63,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 32.484,
+          "p_value": 0.0,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "Yellow (5-9 / 250d)"
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.95,
+          "regime": "2022 Fed Rate-Shock Year",
+          "observations": 251,
+          "exceptions": 27,
+          "expected_exceptions": 12.55,
+          "exception_rate_pct": 10.76,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 13.364,
+          "p_value": 0.0003,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.95,
+          "regime": "2022 Fed Rate-Shock Year",
+          "observations": 251,
+          "exceptions": 28,
+          "expected_exceptions": 12.55,
+          "exception_rate_pct": 11.16,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 15.063,
+          "p_value": 0.0001,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.99,
+          "regime": "2022 Fed Rate-Shock Year",
+          "observations": 251,
+          "exceptions": 8,
+          "expected_exceptions": 2.51,
+          "exception_rate_pct": 3.19,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 7.689,
+          "p_value": 0.0056,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "Yellow (5-9 / 250d)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.99,
+          "regime": "2022 Fed Rate-Shock Year",
+          "observations": 251,
+          "exceptions": 15,
+          "expected_exceptions": 2.51,
+          "exception_rate_pct": 5.98,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 29.292,
+          "p_value": 0.0,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "Red (>=10 / 250d)"
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.95,
+          "regime": "Post-2022 Regime (2023-2026)",
+          "observations": 990,
+          "exceptions": 53,
+          "expected_exceptions": 49.5,
+          "exception_rate_pct": 5.35,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 0.255,
+          "p_value": 0.6137,
+          "reject_h0_at_5pct": false,
+          "model_verdict": "PASS (Calibrated)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.95,
+          "regime": "Post-2022 Regime (2023-2026)",
+          "observations": 990,
+          "exceptions": 49,
+          "expected_exceptions": 49.5,
+          "exception_rate_pct": 4.95,
+          "expected_rate_pct": 5.0,
+          "lr_pof": 0.005,
+          "p_value": 0.9418,
+          "reject_h0_at_5pct": false,
+          "model_verdict": "PASS (Calibrated)",
+          "basel_zone_250d": "N/A (99% Basel metric)"
+        },
+        {
+          "method": "Historical",
+          "confidence_level": 0.99,
+          "regime": "Post-2022 Regime (2023-2026)",
+          "observations": 990,
+          "exceptions": 13,
+          "expected_exceptions": 9.9,
+          "exception_rate_pct": 1.31,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 0.893,
+          "p_value": 0.3448,
+          "reject_h0_at_5pct": false,
+          "model_verdict": "PASS (Calibrated)",
+          "basel_zone_250d": "Green (0-4 / 250d)"
+        },
+        {
+          "method": "Parametric (Normal)",
+          "confidence_level": 0.99,
+          "regime": "Post-2022 Regime (2023-2026)",
+          "observations": 990,
+          "exceptions": 18,
+          "expected_exceptions": 9.9,
+          "exception_rate_pct": 1.82,
+          "expected_rate_pct": 1.0,
+          "lr_pof": 5.389,
+          "p_value": 0.0203,
+          "reject_h0_at_5pct": true,
+          "model_verdict": "REJECT (Underestimates Risk)",
+          "basel_zone_250d": "Yellow (5-9 / 250d)"
+        }
+      ],
+      "timeline_compact": [
+        {
+          "date": "2019-12-31",
+          "return_pct": -0.029,
+          "param_var_99_pct": -0.994,
+          "hist_var_99_pct": -1.144,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-01-08",
+          "return_pct": 0.103,
+          "param_var_99_pct": -0.96,
+          "hist_var_99_pct": -1.061,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-01-15",
+          "return_pct": 0.174,
+          "param_var_99_pct": -0.953,
+          "hist_var_99_pct": -1.061,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-01-23",
+          "return_pct": 0.093,
+          "param_var_99_pct": -0.945,
+          "hist_var_99_pct": -1.061,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-01-27",
+          "return_pct": -1.01,
+          "param_var_99_pct": -0.94,
+          "hist_var_99_pct": -1.061,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-01-30",
+          "return_pct": 0.055,
+          "param_var_99_pct": -0.948,
+          "hist_var_99_pct": -1.104,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-02-06",
+          "return_pct": 0.476,
+          "param_var_99_pct": -0.947,
+          "hist_var_99_pct": -1.104,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-02-13",
+          "return_pct": -0.201,
+          "param_var_99_pct": -0.949,
+          "hist_var_99_pct": -1.104,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-02-21",
+          "return_pct": -0.206,
+          "param_var_99_pct": -0.948,
+          "hist_var_99_pct": -1.104,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-02-24",
+          "return_pct": -1.495,
+          "param_var_99_pct": -0.95,
+          "hist_var_99_pct": -1.104,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-02-25",
+          "return_pct": -1.309,
+          "param_var_99_pct": -0.982,
+          "hist_var_99_pct": -1.339,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-02-27",
+          "return_pct": -1.917,
+          "param_var_99_pct": -0.999,
+          "hist_var_99_pct": -1.396,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-02-28",
+          "return_pct": 0.09,
+          "param_var_99_pct": -1.045,
+          "hist_var_99_pct": -1.487,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-03-06",
+          "return_pct": 0.241,
+          "param_var_99_pct": -1.089,
+          "hist_var_99_pct": -1.487,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-03-09",
+          "return_pct": -3.861,
+          "param_var_99_pct": -1.086,
+          "hist_var_99_pct": -1.487,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-03-11",
+          "return_pct": -3.705,
+          "param_var_99_pct": -1.25,
+          "hist_var_99_pct": -1.546,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-03-12",
+          "return_pct": -6.188,
+          "param_var_99_pct": -1.375,
+          "hist_var_99_pct": -1.759,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-03-13",
+          "return_pct": 4.09,
+          "param_var_99_pct": -1.671,
+          "hist_var_99_pct": -2.829,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-03-16",
+          "return_pct": -5.406,
+          "param_var_99_pct": -1.759,
+          "hist_var_99_pct": -2.829,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-03-18",
+          "return_pct": -4.456,
+          "param_var_99_pct": -1.963,
+          "hist_var_99_pct": -3.785,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2020-03-20",
+          "return_pct": 0.149,
+          "param_var_99_pct": -2.088,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-03-27",
+          "return_pct": -1.721,
+          "param_var_99_pct": -2.239,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-04-01",
+          "return_pct": -2.29,
+          "param_var_99_pct": -2.276,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-04-03",
+          "return_pct": -1.053,
+          "param_var_99_pct": -2.321,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-04-13",
+          "return_pct": -0.091,
+          "param_var_99_pct": -2.395,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-04-20",
+          "return_pct": -0.656,
+          "param_var_99_pct": -2.404,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-04-27",
+          "return_pct": 0.274,
+          "param_var_99_pct": -2.433,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-05-04",
+          "return_pct": 0.409,
+          "param_var_99_pct": -2.453,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-05-11",
+          "return_pct": -0.116,
+          "param_var_99_pct": -2.431,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-05-18",
+          "return_pct": 1.333,
+          "param_var_99_pct": -2.435,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-05-26",
+          "return_pct": 0.187,
+          "param_var_99_pct": -2.446,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-02",
+          "return_pct": 0.737,
+          "param_var_99_pct": -2.441,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-09",
+          "return_pct": 0.197,
+          "param_var_99_pct": -2.446,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-11",
+          "return_pct": -3.093,
+          "param_var_99_pct": -2.444,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-16",
+          "return_pct": 0.446,
+          "param_var_99_pct": -2.496,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-23",
+          "return_pct": 0.218,
+          "param_var_99_pct": -2.49,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-06-30",
+          "return_pct": 0.635,
+          "param_var_99_pct": -2.507,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-07-08",
+          "return_pct": 0.557,
+          "param_var_99_pct": -2.503,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-07-15",
+          "return_pct": 0.215,
+          "param_var_99_pct": -2.502,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-07-22",
+          "return_pct": 0.231,
+          "param_var_99_pct": -2.503,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-07-29",
+          "return_pct": 0.674,
+          "param_var_99_pct": -2.496,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-08-05",
+          "return_pct": 0.166,
+          "param_var_99_pct": -2.474,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-08-12",
+          "return_pct": 0.967,
+          "param_var_99_pct": -2.473,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-08-19",
+          "return_pct": -0.841,
+          "param_var_99_pct": -2.476,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-08-26",
+          "return_pct": 0.597,
+          "param_var_99_pct": -2.471,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-09-02",
+          "return_pct": 0.657,
+          "param_var_99_pct": -2.471,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-09-10",
+          "return_pct": -1.023,
+          "param_var_99_pct": -2.517,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-09-17",
+          "return_pct": -0.454,
+          "param_var_99_pct": -2.523,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-09-24",
+          "return_pct": 0.171,
+          "param_var_99_pct": -2.546,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-10-01",
+          "return_pct": 0.776,
+          "param_var_99_pct": -2.536,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-10-08",
+          "return_pct": 0.509,
+          "param_var_99_pct": -2.539,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-10-15",
+          "return_pct": -0.391,
+          "param_var_99_pct": -2.542,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-10-22",
+          "return_pct": -0.149,
+          "param_var_99_pct": -2.551,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-10-29",
+          "return_pct": 0.176,
+          "param_var_99_pct": -2.584,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-11-05",
+          "return_pct": 1.603,
+          "param_var_99_pct": -2.601,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-11-12",
+          "return_pct": -0.08,
+          "param_var_99_pct": -2.607,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-11-19",
+          "return_pct": 0.417,
+          "param_var_99_pct": -2.607,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-11-27",
+          "return_pct": 0.381,
+          "param_var_99_pct": -2.605,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-12-04",
+          "return_pct": 0.096,
+          "param_var_99_pct": -2.604,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-12-11",
+          "return_pct": -0.098,
+          "param_var_99_pct": -2.61,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-12-18",
+          "return_pct": -0.316,
+          "param_var_99_pct": -2.608,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2020-12-28",
+          "return_pct": 0.452,
+          "param_var_99_pct": -2.611,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-01-05",
+          "return_pct": 0.503,
+          "param_var_99_pct": -2.609,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-01-12",
+          "return_pct": 0.262,
+          "param_var_99_pct": -2.621,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-01-20",
+          "return_pct": 1.01,
+          "param_var_99_pct": -2.623,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-01-27",
+          "return_pct": -1.376,
+          "param_var_99_pct": -2.618,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-02-03",
+          "return_pct": -0.276,
+          "param_var_99_pct": -2.64,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-02-10",
+          "return_pct": 0.102,
+          "param_var_99_pct": -2.642,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-02-18",
+          "return_pct": -0.445,
+          "param_var_99_pct": -2.644,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-02-25",
+          "return_pct": -2.07,
+          "param_var_99_pct": -2.599,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-03-04",
+          "return_pct": -0.861,
+          "param_var_99_pct": -2.624,
+          "hist_var_99_pct": -4.165,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-03-11",
+          "return_pct": 0.615,
+          "param_var_99_pct": -2.292,
+          "hist_var_99_pct": -2.7,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-03-18",
+          "return_pct": -1.171,
+          "param_var_99_pct": -1.933,
+          "hist_var_99_pct": -2.053,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-03-25",
+          "return_pct": 0.168,
+          "param_var_99_pct": -1.794,
+          "hist_var_99_pct": -2.053,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-04-01",
+          "return_pct": 1.221,
+          "param_var_99_pct": -1.698,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-04-09",
+          "return_pct": 0.114,
+          "param_var_99_pct": -1.594,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-04-16",
+          "return_pct": -0.02,
+          "param_var_99_pct": -1.58,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-04-23",
+          "return_pct": 0.673,
+          "param_var_99_pct": -1.55,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-04-30",
+          "return_pct": -0.499,
+          "param_var_99_pct": -1.51,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-05-07",
+          "return_pct": 0.6,
+          "param_var_99_pct": -1.511,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-05-12",
+          "return_pct": -1.559,
+          "param_var_99_pct": -1.518,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-05-14",
+          "return_pct": 1.108,
+          "param_var_99_pct": -1.542,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-05-21",
+          "return_pct": -0.012,
+          "param_var_99_pct": -1.524,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-05-28",
+          "return_pct": 0.115,
+          "param_var_99_pct": -1.524,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-06-07",
+          "return_pct": -0.003,
+          "param_var_99_pct": -1.524,
+          "hist_var_99_pct": -2.024,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-06-14",
+          "return_pct": -0.044,
+          "param_var_99_pct": -1.444,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-06-21",
+          "return_pct": 0.287,
+          "param_var_99_pct": -1.453,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-06-28",
+          "return_pct": 0.391,
+          "param_var_99_pct": -1.43,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-07-06",
+          "return_pct": 0.475,
+          "param_var_99_pct": -1.418,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-07-13",
+          "return_pct": -0.226,
+          "param_var_99_pct": -1.416,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-07-20",
+          "return_pct": 0.47,
+          "param_var_99_pct": -1.42,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-07-27",
+          "return_pct": -0.341,
+          "param_var_99_pct": -1.412,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-08-03",
+          "return_pct": 0.428,
+          "param_var_99_pct": -1.412,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-08-10",
+          "return_pct": -0.095,
+          "param_var_99_pct": -1.395,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-08-17",
+          "return_pct": -0.621,
+          "param_var_99_pct": -1.392,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-08-24",
+          "return_pct": -0.06,
+          "param_var_99_pct": -1.392,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-08-31",
+          "return_pct": -0.316,
+          "param_var_99_pct": -1.385,
+          "hist_var_99_pct": -1.791,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-09-08",
+          "return_pct": -0.055,
+          "param_var_99_pct": -1.307,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-09-15",
+          "return_pct": 0.044,
+          "param_var_99_pct": -1.293,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-09-22",
+          "return_pct": 0.669,
+          "param_var_99_pct": -1.277,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-09-28",
+          "return_pct": -1.708,
+          "param_var_99_pct": -1.279,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2021-09-29",
+          "return_pct": 0.097,
+          "param_var_99_pct": -1.311,
+          "hist_var_99_pct": -1.635,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-10-06",
+          "return_pct": 0.448,
+          "param_var_99_pct": -1.302,
+          "hist_var_99_pct": -1.635,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-10-13",
+          "return_pct": 0.932,
+          "param_var_99_pct": -1.299,
+          "hist_var_99_pct": -1.635,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-10-20",
+          "return_pct": 0.134,
+          "param_var_99_pct": -1.29,
+          "hist_var_99_pct": -1.635,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-10-27",
+          "return_pct": 0.257,
+          "param_var_99_pct": -1.237,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-11-03",
+          "return_pct": 0.018,
+          "param_var_99_pct": -1.181,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-11-10",
+          "return_pct": -0.893,
+          "param_var_99_pct": -1.16,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-11-17",
+          "return_pct": 0.089,
+          "param_var_99_pct": -1.166,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-11-24",
+          "return_pct": 0.378,
+          "param_var_99_pct": -1.176,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-12-02",
+          "return_pct": 0.56,
+          "param_var_99_pct": -1.191,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-12-09",
+          "return_pct": -0.383,
+          "param_var_99_pct": -1.189,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-12-16",
+          "return_pct": -0.457,
+          "param_var_99_pct": -1.201,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-12-23",
+          "return_pct": 0.133,
+          "param_var_99_pct": -1.216,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2021-12-31",
+          "return_pct": -0.038,
+          "param_var_99_pct": -1.219,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-01-05",
+          "return_pct": -1.489,
+          "param_var_99_pct": -1.216,
+          "hist_var_99_pct": -1.479,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-01-07",
+          "return_pct": -0.165,
+          "param_var_99_pct": -1.234,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-01-14",
+          "return_pct": -0.126,
+          "param_var_99_pct": -1.239,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-01-18",
+          "return_pct": -1.453,
+          "param_var_99_pct": -1.236,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-01-24",
+          "return_pct": -0.044,
+          "param_var_99_pct": -1.262,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-01-31",
+          "return_pct": 1.162,
+          "param_var_99_pct": -1.233,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-03",
+          "return_pct": -1.45,
+          "param_var_99_pct": -1.238,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-07",
+          "return_pct": 0.074,
+          "param_var_99_pct": -1.261,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-10",
+          "return_pct": -1.432,
+          "param_var_99_pct": -1.266,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-14",
+          "return_pct": -0.527,
+          "param_var_99_pct": -1.29,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-22",
+          "return_pct": -0.718,
+          "param_var_99_pct": -1.295,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-02-23",
+          "return_pct": -1.393,
+          "param_var_99_pct": -1.257,
+          "hist_var_99_pct": -1.472,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-01",
+          "return_pct": -0.539,
+          "param_var_99_pct": -1.256,
+          "hist_var_99_pct": -1.472,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-07",
+          "return_pct": -1.914,
+          "param_var_99_pct": -1.222,
+          "hist_var_99_pct": -1.472,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-03-08",
+          "return_pct": -0.283,
+          "param_var_99_pct": -1.262,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-14",
+          "return_pct": -1.46,
+          "param_var_99_pct": -1.271,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-15",
+          "return_pct": 0.916,
+          "param_var_99_pct": -1.296,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-22",
+          "return_pct": 0.348,
+          "param_var_99_pct": -1.337,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-03-29",
+          "return_pct": 1.176,
+          "param_var_99_pct": -1.337,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-05",
+          "return_pct": -1.573,
+          "param_var_99_pct": -1.345,
+          "hist_var_99_pct": -1.525,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-04-11",
+          "return_pct": -1.497,
+          "param_var_99_pct": -1.384,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-12",
+          "return_pct": -0.226,
+          "param_var_99_pct": -1.402,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-20",
+          "return_pct": 0.276,
+          "param_var_99_pct": -1.416,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-26",
+          "return_pct": -1.475,
+          "param_var_99_pct": -1.45,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-27",
+          "return_pct": -0.21,
+          "param_var_99_pct": -1.472,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-04-29",
+          "return_pct": -1.988,
+          "param_var_99_pct": -1.481,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-05-04",
+          "return_pct": 1.819,
+          "param_var_99_pct": -1.513,
+          "hist_var_99_pct": -1.642,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-05-05",
+          "return_pct": -2.966,
+          "param_var_99_pct": -1.53,
+          "hist_var_99_pct": -1.642,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-05-09",
+          "return_pct": -1.821,
+          "param_var_99_pct": -1.596,
+          "hist_var_99_pct": -1.813,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-05-11",
+          "return_pct": -0.491,
+          "param_var_99_pct": -1.603,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-05-18",
+          "return_pct": -1.559,
+          "param_var_99_pct": -1.61,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-05-25",
+          "return_pct": 0.561,
+          "param_var_99_pct": -1.632,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-06-02",
+          "return_pct": 1.259,
+          "param_var_99_pct": -1.646,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-06-09",
+          "return_pct": -1.382,
+          "param_var_99_pct": -1.675,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-06-13",
+          "return_pct": -3.214,
+          "param_var_99_pct": -1.713,
+          "hist_var_99_pct": -1.869,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-06-16",
+          "return_pct": -1.527,
+          "param_var_99_pct": -1.798,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-06-24",
+          "return_pct": 1.389,
+          "param_var_99_pct": -1.821,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-07-01",
+          "return_pct": 0.658,
+          "param_var_99_pct": -1.84,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-07-11",
+          "return_pct": -0.688,
+          "param_var_99_pct": -1.844,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-07-18",
+          "return_pct": -0.506,
+          "param_var_99_pct": -1.851,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-07-25",
+          "return_pct": -0.26,
+          "param_var_99_pct": -1.865,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-08-01",
+          "return_pct": 0.464,
+          "param_var_99_pct": -1.881,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-08-08",
+          "return_pct": 0.363,
+          "param_var_99_pct": -1.898,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-08-15",
+          "return_pct": -0.061,
+          "param_var_99_pct": -1.913,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-08-22",
+          "return_pct": -1.199,
+          "param_var_99_pct": -1.931,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-08-29",
+          "return_pct": -0.664,
+          "param_var_99_pct": -1.972,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-09-06",
+          "return_pct": -1.031,
+          "param_var_99_pct": -1.987,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-09-13",
+          "return_pct": -2.588,
+          "param_var_99_pct": -2.005,
+          "hist_var_99_pct": -1.952,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2022-09-20",
+          "return_pct": -0.854,
+          "param_var_99_pct": -2.045,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-09-27",
+          "return_pct": -0.946,
+          "param_var_99_pct": -2.062,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-10-04",
+          "return_pct": 1.825,
+          "param_var_99_pct": -2.114,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-10-11",
+          "return_pct": -0.501,
+          "param_var_99_pct": -2.164,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-10-18",
+          "return_pct": 0.504,
+          "param_var_99_pct": -2.194,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-10-25",
+          "return_pct": 1.524,
+          "param_var_99_pct": -2.212,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-11-01",
+          "return_pct": 0.523,
+          "param_var_99_pct": -2.227,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-11-08",
+          "return_pct": 0.843,
+          "param_var_99_pct": -2.252,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-11-15",
+          "return_pct": 1.406,
+          "param_var_99_pct": -2.355,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-11-22",
+          "return_pct": 0.958,
+          "param_var_99_pct": -2.359,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-11-30",
+          "return_pct": 2.294,
+          "param_var_99_pct": -2.354,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-12-07",
+          "return_pct": 0.255,
+          "param_var_99_pct": -2.385,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-12-14",
+          "return_pct": -0.336,
+          "param_var_99_pct": -2.385,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-12-21",
+          "return_pct": 0.88,
+          "param_var_99_pct": -2.406,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2022-12-29",
+          "return_pct": 1.436,
+          "param_var_99_pct": -2.424,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-01-06",
+          "return_pct": 1.883,
+          "param_var_99_pct": -2.419,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-01-13",
+          "return_pct": 0.195,
+          "param_var_99_pct": -2.424,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-01-23",
+          "return_pct": 0.764,
+          "param_var_99_pct": -2.406,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-01-30",
+          "return_pct": -0.91,
+          "param_var_99_pct": -2.392,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-02-06",
+          "return_pct": -0.622,
+          "param_var_99_pct": -2.399,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-02-13",
+          "return_pct": 0.681,
+          "param_var_99_pct": -2.394,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-02-21",
+          "return_pct": -1.609,
+          "param_var_99_pct": -2.393,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-02-28",
+          "return_pct": 0.006,
+          "param_var_99_pct": -2.401,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-03-07",
+          "return_pct": -0.843,
+          "param_var_99_pct": -2.374,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-03-14",
+          "return_pct": 0.617,
+          "param_var_99_pct": -2.359,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-03-21",
+          "return_pct": 0.371,
+          "param_var_99_pct": -2.327,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-03-28",
+          "return_pct": 0.072,
+          "param_var_99_pct": -2.328,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-04-04",
+          "return_pct": 0.21,
+          "param_var_99_pct": -2.318,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-04-12",
+          "return_pct": -0.363,
+          "param_var_99_pct": -2.273,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-04-19",
+          "return_pct": -0.177,
+          "param_var_99_pct": -2.265,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-04-26",
+          "return_pct": -0.151,
+          "param_var_99_pct": -2.229,
+          "hist_var_99_pct": -2.294,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-05-03",
+          "return_pct": -0.072,
+          "param_var_99_pct": -2.202,
+          "hist_var_99_pct": -2.258,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-05-10",
+          "return_pct": 0.564,
+          "param_var_99_pct": -2.111,
+          "hist_var_99_pct": -1.867,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-05-17",
+          "return_pct": 0.209,
+          "param_var_99_pct": -2.111,
+          "hist_var_99_pct": -1.867,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-05-24",
+          "return_pct": -0.642,
+          "param_var_99_pct": -2.096,
+          "hist_var_99_pct": -1.867,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-06-01",
+          "return_pct": 0.763,
+          "param_var_99_pct": -2.088,
+          "hist_var_99_pct": -1.867,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-06-08",
+          "return_pct": 1.013,
+          "param_var_99_pct": -2.073,
+          "hist_var_99_pct": -1.867,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-06-15",
+          "return_pct": 0.996,
+          "param_var_99_pct": -1.957,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-06-23",
+          "return_pct": -0.474,
+          "param_var_99_pct": -1.948,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-06-30",
+          "return_pct": 0.982,
+          "param_var_99_pct": -1.938,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-07-10",
+          "return_pct": 0.21,
+          "param_var_99_pct": -1.952,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-07-17",
+          "return_pct": 0.271,
+          "param_var_99_pct": -1.947,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-07-24",
+          "return_pct": -0.002,
+          "param_var_99_pct": -1.945,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-07-31",
+          "return_pct": 0.244,
+          "param_var_99_pct": -1.94,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-08-07",
+          "return_pct": 0.163,
+          "param_var_99_pct": -1.947,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-08-14",
+          "return_pct": 0.069,
+          "param_var_99_pct": -1.942,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-08-21",
+          "return_pct": -0.041,
+          "param_var_99_pct": -1.94,
+          "hist_var_99_pct": -1.788,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-08-28",
+          "return_pct": 0.643,
+          "param_var_99_pct": -1.913,
+          "hist_var_99_pct": -1.716,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-09-05",
+          "return_pct": -0.782,
+          "param_var_99_pct": -1.896,
+          "hist_var_99_pct": -1.716,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-09-12",
+          "return_pct": -0.229,
+          "param_var_99_pct": -1.887,
+          "hist_var_99_pct": -1.716,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-09-19",
+          "return_pct": -0.366,
+          "param_var_99_pct": -1.834,
+          "hist_var_99_pct": -1.559,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-09-21",
+          "return_pct": -1.737,
+          "param_var_99_pct": -1.827,
+          "hist_var_99_pct": -1.559,
+          "breach_param_99": false,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2023-09-26",
+          "return_pct": -0.982,
+          "param_var_99_pct": -1.816,
+          "hist_var_99_pct": -1.674,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-10-03",
+          "return_pct": -1.346,
+          "param_var_99_pct": -1.77,
+          "hist_var_99_pct": -1.674,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-10-10",
+          "return_pct": 0.488,
+          "param_var_99_pct": -1.725,
+          "hist_var_99_pct": -1.559,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-10-17",
+          "return_pct": -0.316,
+          "param_var_99_pct": -1.695,
+          "hist_var_99_pct": -1.476,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-10-24",
+          "return_pct": 0.951,
+          "param_var_99_pct": -1.702,
+          "hist_var_99_pct": -1.476,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-10-25",
+          "return_pct": -1.515,
+          "param_var_99_pct": -1.696,
+          "hist_var_99_pct": -1.476,
+          "breach_param_99": false,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2023-10-31",
+          "return_pct": -0.049,
+          "param_var_99_pct": -1.71,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-11-07",
+          "return_pct": 0.333,
+          "param_var_99_pct": -1.695,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-11-14",
+          "return_pct": 1.755,
+          "param_var_99_pct": -1.56,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-11-21",
+          "return_pct": -0.223,
+          "param_var_99_pct": -1.558,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-11-29",
+          "return_pct": 0.174,
+          "param_var_99_pct": -1.546,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-12-06",
+          "return_pct": 0.196,
+          "param_var_99_pct": -1.51,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-12-13",
+          "return_pct": 1.642,
+          "param_var_99_pct": -1.496,
+          "hist_var_99_pct": -1.511,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-12-20",
+          "return_pct": -0.852,
+          "param_var_99_pct": -1.465,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2023-12-28",
+          "return_pct": 0.038,
+          "param_var_99_pct": -1.445,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-01-05",
+          "return_pct": -0.145,
+          "param_var_99_pct": -1.449,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-01-12",
+          "return_pct": 0.154,
+          "param_var_99_pct": -1.431,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-01-22",
+          "return_pct": -0.095,
+          "param_var_99_pct": -1.45,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-01-29",
+          "return_pct": 0.593,
+          "param_var_99_pct": -1.45,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-02-05",
+          "return_pct": -0.799,
+          "param_var_99_pct": -1.427,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-02-12",
+          "return_pct": 0.085,
+          "param_var_99_pct": -1.418,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-02-13",
+          "return_pct": -1.544,
+          "param_var_99_pct": -1.417,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2024-02-20",
+          "return_pct": -0.144,
+          "param_var_99_pct": -1.43,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-02-27",
+          "return_pct": -0.072,
+          "param_var_99_pct": -1.397,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-03-05",
+          "return_pct": -0.339,
+          "param_var_99_pct": -1.39,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-03-12",
+          "return_pct": 0.362,
+          "param_var_99_pct": -1.377,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-03-19",
+          "return_pct": 0.195,
+          "param_var_99_pct": -1.388,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-03-26",
+          "return_pct": 0.054,
+          "param_var_99_pct": -1.385,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-04-03",
+          "return_pct": 0.054,
+          "param_var_99_pct": -1.387,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-04-10",
+          "return_pct": -1.291,
+          "param_var_99_pct": -1.388,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-04-17",
+          "return_pct": -0.069,
+          "param_var_99_pct": -1.427,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-04-24",
+          "return_pct": -0.012,
+          "param_var_99_pct": -1.424,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-05-01",
+          "return_pct": 0.151,
+          "param_var_99_pct": -1.433,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-05-08",
+          "return_pct": -0.356,
+          "param_var_99_pct": -1.433,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-05-15",
+          "return_pct": 1.151,
+          "param_var_99_pct": -1.422,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-05-22",
+          "return_pct": -0.401,
+          "param_var_99_pct": -1.421,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-05-30",
+          "return_pct": -0.041,
+          "param_var_99_pct": -1.432,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-06-06",
+          "return_pct": 0.052,
+          "param_var_99_pct": -1.421,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-06-13",
+          "return_pct": 0.329,
+          "param_var_99_pct": -1.435,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-06-21",
+          "return_pct": -0.332,
+          "param_var_99_pct": -1.423,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-06-28",
+          "return_pct": -0.622,
+          "param_var_99_pct": -1.419,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-07-08",
+          "return_pct": -0.211,
+          "param_var_99_pct": -1.407,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-07-15",
+          "return_pct": -0.388,
+          "param_var_99_pct": -1.395,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-07-22",
+          "return_pct": 0.513,
+          "param_var_99_pct": -1.414,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-07-24",
+          "return_pct": -1.614,
+          "param_var_99_pct": -1.416,
+          "hist_var_99_pct": -1.48,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2024-07-29",
+          "return_pct": 0.234,
+          "param_var_99_pct": -1.431,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-08-05",
+          "return_pct": -1.589,
+          "param_var_99_pct": -1.413,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2024-08-12",
+          "return_pct": 0.26,
+          "param_var_99_pct": -1.444,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-08-19",
+          "return_pct": 0.732,
+          "param_var_99_pct": -1.421,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-08-26",
+          "return_pct": -0.26,
+          "param_var_99_pct": -1.412,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-09-03",
+          "return_pct": -0.87,
+          "param_var_99_pct": -1.41,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-09-10",
+          "return_pct": 0.333,
+          "param_var_99_pct": -1.422,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-09-17",
+          "return_pct": 0.024,
+          "param_var_99_pct": -1.413,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-09-24",
+          "return_pct": 0.79,
+          "param_var_99_pct": -1.383,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-10-01",
+          "return_pct": 0.053,
+          "param_var_99_pct": -1.37,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-10-08",
+          "return_pct": -0.35,
+          "param_var_99_pct": -1.358,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-10-15",
+          "return_pct": -0.53,
+          "param_var_99_pct": -1.348,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-10-22",
+          "return_pct": 0.195,
+          "param_var_99_pct": -1.331,
+          "hist_var_99_pct": -1.529,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-10-29",
+          "return_pct": 0.198,
+          "param_var_99_pct": -1.309,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-11-05",
+          "return_pct": 0.929,
+          "param_var_99_pct": -1.303,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-11-12",
+          "return_pct": -0.831,
+          "param_var_99_pct": -1.312,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-11-19",
+          "return_pct": 0.454,
+          "param_var_99_pct": -1.32,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-11-26",
+          "return_pct": 0.048,
+          "param_var_99_pct": -1.316,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-12-04",
+          "return_pct": 0.615,
+          "param_var_99_pct": -1.301,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-12-11",
+          "return_pct": 0.234,
+          "param_var_99_pct": -1.305,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2024-12-18",
+          "return_pct": -2.344,
+          "param_var_99_pct": -1.3,
+          "hist_var_99_pct": -1.45,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2024-12-26",
+          "return_pct": 0.117,
+          "param_var_99_pct": -1.348,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-01-03",
+          "return_pct": 0.522,
+          "param_var_99_pct": -1.337,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-01-13",
+          "return_pct": -0.177,
+          "param_var_99_pct": -1.359,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-01-21",
+          "return_pct": 0.898,
+          "param_var_99_pct": -1.345,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-01-28",
+          "return_pct": 0.584,
+          "param_var_99_pct": -1.352,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-02-04",
+          "return_pct": 0.73,
+          "param_var_99_pct": -1.346,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-02-11",
+          "return_pct": -0.289,
+          "param_var_99_pct": -1.34,
+          "hist_var_99_pct": -1.566,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-02-19",
+          "return_pct": 0.065,
+          "param_var_99_pct": -1.318,
+          "hist_var_99_pct": -1.473,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-02-26",
+          "return_pct": 0.397,
+          "param_var_99_pct": -1.316,
+          "hist_var_99_pct": -1.473,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-03-05",
+          "return_pct": 0.933,
+          "param_var_99_pct": -1.34,
+          "hist_var_99_pct": -1.473,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-03-10",
+          "return_pct": -1.498,
+          "param_var_99_pct": -1.352,
+          "hist_var_99_pct": -1.473,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2025-03-12",
+          "return_pct": 0.277,
+          "param_var_99_pct": -1.377,
+          "hist_var_99_pct": -1.544,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-03-19",
+          "return_pct": 0.844,
+          "param_var_99_pct": -1.375,
+          "hist_var_99_pct": -1.544,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-03-26",
+          "return_pct": -0.856,
+          "param_var_99_pct": -1.377,
+          "hist_var_99_pct": -1.544,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-02",
+          "return_pct": 0.377,
+          "param_var_99_pct": -1.39,
+          "hist_var_99_pct": -1.544,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-03",
+          "return_pct": -2.417,
+          "param_var_99_pct": -1.389,
+          "hist_var_99_pct": -1.544,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2025-04-04",
+          "return_pct": -3.714,
+          "param_var_99_pct": -1.439,
+          "hist_var_99_pct": -1.602,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2025-04-07",
+          "return_pct": -1.934,
+          "param_var_99_pct": -1.555,
+          "hist_var_99_pct": -1.986,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-08",
+          "return_pct": -1.687,
+          "param_var_99_pct": -1.589,
+          "hist_var_99_pct": -2.143,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-09",
+          "return_pct": 6.468,
+          "param_var_99_pct": -1.615,
+          "hist_var_99_pct": -2.143,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-10",
+          "return_pct": -2.542,
+          "param_var_99_pct": -1.83,
+          "hist_var_99_pct": -2.143,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2025-04-16",
+          "return_pct": -0.41,
+          "param_var_99_pct": -1.857,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-04-24",
+          "return_pct": 1.664,
+          "param_var_99_pct": -1.875,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-05-01",
+          "return_pct": 0.025,
+          "param_var_99_pct": -1.864,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-05-08",
+          "return_pct": -0.268,
+          "param_var_99_pct": -1.86,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-05-15",
+          "return_pct": 0.627,
+          "param_var_99_pct": -1.864,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-05-22",
+          "return_pct": 0.127,
+          "param_var_99_pct": -1.873,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-05-30",
+          "return_pct": -0.165,
+          "param_var_99_pct": -1.859,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-06-06",
+          "return_pct": -0.025,
+          "param_var_99_pct": -1.86,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-06-13",
+          "return_pct": -0.742,
+          "param_var_99_pct": -1.846,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-06-23",
+          "return_pct": 0.752,
+          "param_var_99_pct": -1.857,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-06-30",
+          "return_pct": 0.59,
+          "param_var_99_pct": -1.852,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-07-08",
+          "return_pct": -0.076,
+          "param_var_99_pct": -1.849,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-07-15",
+          "return_pct": -0.294,
+          "param_var_99_pct": -1.851,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-07-22",
+          "return_pct": 0.312,
+          "param_var_99_pct": -1.826,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-07-29",
+          "return_pct": 0.344,
+          "param_var_99_pct": -1.8,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-08-05",
+          "return_pct": -0.133,
+          "param_var_99_pct": -1.796,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-08-12",
+          "return_pct": 0.78,
+          "param_var_99_pct": -1.764,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-08-19",
+          "return_pct": -0.23,
+          "param_var_99_pct": -1.769,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-08-26",
+          "return_pct": 0.189,
+          "param_var_99_pct": -1.769,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-09-03",
+          "return_pct": 0.548,
+          "param_var_99_pct": -1.768,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-09-10",
+          "return_pct": 0.444,
+          "param_var_99_pct": -1.745,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-09-17",
+          "return_pct": -0.245,
+          "param_var_99_pct": -1.748,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-09-24",
+          "return_pct": -0.477,
+          "param_var_99_pct": -1.741,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-10-01",
+          "return_pct": 0.405,
+          "param_var_99_pct": -1.739,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-10-08",
+          "return_pct": 0.513,
+          "param_var_99_pct": -1.728,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-10-15",
+          "return_pct": 0.255,
+          "param_var_99_pct": -1.752,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-10-22",
+          "return_pct": -0.428,
+          "param_var_99_pct": -1.746,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-10-29",
+          "return_pct": -0.322,
+          "param_var_99_pct": -1.739,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-11-05",
+          "return_pct": 0.172,
+          "param_var_99_pct": -1.743,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-11-12",
+          "return_pct": 0.298,
+          "param_var_99_pct": -1.734,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-11-19",
+          "return_pct": 0.052,
+          "param_var_99_pct": -1.741,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-11-26",
+          "return_pct": 0.559,
+          "param_var_99_pct": -1.757,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-12-04",
+          "return_pct": -0.229,
+          "param_var_99_pct": -1.76,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-12-11",
+          "return_pct": 0.186,
+          "param_var_99_pct": -1.764,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-12-18",
+          "return_pct": 0.757,
+          "param_var_99_pct": -1.767,
+          "hist_var_99_pct": -2.381,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2025-12-26",
+          "return_pct": 0.092,
+          "param_var_99_pct": -1.717,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-01-05",
+          "return_pct": 0.976,
+          "param_var_99_pct": -1.715,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-01-12",
+          "return_pct": 0.29,
+          "param_var_99_pct": -1.696,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-01-20",
+          "return_pct": -0.932,
+          "param_var_99_pct": -1.692,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-01-27",
+          "return_pct": 0.71,
+          "param_var_99_pct": -1.696,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-01-30",
+          "return_pct": -1.762,
+          "param_var_99_pct": -1.694,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-02-03",
+          "return_pct": 0.2,
+          "param_var_99_pct": -1.719,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-02-10",
+          "return_pct": 0.039,
+          "param_var_99_pct": -1.728,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-02-18",
+          "return_pct": 0.513,
+          "param_var_99_pct": -1.734,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-02-25",
+          "return_pct": 0.331,
+          "param_var_99_pct": -1.728,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-03-04",
+          "return_pct": 0.312,
+          "param_var_99_pct": -1.723,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-03-11",
+          "return_pct": -0.358,
+          "param_var_99_pct": -1.697,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-03-18",
+          "return_pct": -1.238,
+          "param_var_99_pct": -1.717,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-03-20",
+          "return_pct": -1.978,
+          "param_var_99_pct": -1.73,
+          "hist_var_99_pct": -2.18,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-03-25",
+          "return_pct": 1.109,
+          "param_var_99_pct": -1.766,
+          "hist_var_99_pct": -2.202,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-04-01",
+          "return_pct": 0.701,
+          "param_var_99_pct": -1.801,
+          "hist_var_99_pct": -2.202,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-04-09",
+          "return_pct": 0.244,
+          "param_var_99_pct": -1.601,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-04-16",
+          "return_pct": -0.196,
+          "param_var_99_pct": -1.279,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-04-23",
+          "return_pct": -0.545,
+          "param_var_99_pct": -1.267,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-04-30",
+          "return_pct": 0.974,
+          "param_var_99_pct": -1.271,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-05-07",
+          "return_pct": -0.397,
+          "param_var_99_pct": -1.295,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-05-14",
+          "return_pct": 0.091,
+          "param_var_99_pct": -1.295,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-05-15",
+          "return_pct": -1.312,
+          "param_var_99_pct": -1.295,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-05-21",
+          "return_pct": 0.115,
+          "param_var_99_pct": -1.313,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-05-29",
+          "return_pct": 0.274,
+          "param_var_99_pct": -1.305,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-06-05",
+          "return_pct": -2.55,
+          "param_var_99_pct": -1.309,
+          "hist_var_99_pct": -1.552,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2026-06-10",
+          "return_pct": -1.403,
+          "param_var_99_pct": -1.375,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-06-12",
+          "return_pct": 0.236,
+          "param_var_99_pct": -1.418,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-06-22",
+          "return_pct": -0.337,
+          "param_var_99_pct": -1.422,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-06-29",
+          "return_pct": 0.736,
+          "param_var_99_pct": -1.44,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-07-07",
+          "return_pct": -0.751,
+          "param_var_99_pct": -1.437,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-07-14",
+          "return_pct": 0.68,
+          "param_var_99_pct": -1.456,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-07-21",
+          "return_pct": 0.752,
+          "param_var_99_pct": -1.467,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-07-28",
+          "return_pct": 0.061,
+          "param_var_99_pct": -1.481,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-08-04",
+          "return_pct": 1.309,
+          "param_var_99_pct": -1.487,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-08-11",
+          "return_pct": -0.049,
+          "param_var_99_pct": -1.496,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-08-18",
+          "return_pct": -0.664,
+          "param_var_99_pct": -1.489,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-08-25",
+          "return_pct": 0.621,
+          "param_var_99_pct": -1.491,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-09-01",
+          "return_pct": -1.07,
+          "param_var_99_pct": -1.494,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-09-09",
+          "return_pct": -0.449,
+          "param_var_99_pct": -1.512,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-09-16",
+          "return_pct": -0.317,
+          "param_var_99_pct": -1.533,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-09-23",
+          "return_pct": -1.181,
+          "param_var_99_pct": -1.541,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-09-30",
+          "return_pct": -0.305,
+          "param_var_99_pct": -1.565,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-10-07",
+          "return_pct": -0.538,
+          "param_var_99_pct": -1.568,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-10-14",
+          "return_pct": -0.871,
+          "param_var_99_pct": -1.546,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-10-21",
+          "return_pct": 0.302,
+          "param_var_99_pct": -1.553,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-10-28",
+          "return_pct": -0.097,
+          "param_var_99_pct": -1.559,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-11-04",
+          "return_pct": 1.724,
+          "param_var_99_pct": -1.558,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-11-05",
+          "return_pct": -2.252,
+          "param_var_99_pct": -1.571,
+          "hist_var_99_pct": -1.731,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2026-11-11",
+          "return_pct": 0.534,
+          "param_var_99_pct": -1.628,
+          "hist_var_99_pct": -1.873,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-11-18",
+          "return_pct": -0.303,
+          "param_var_99_pct": -1.631,
+          "hist_var_99_pct": -1.873,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-11-20",
+          "return_pct": -2.251,
+          "param_var_99_pct": -1.636,
+          "hist_var_99_pct": -1.873,
+          "breach_param_99": true,
+          "breach_hist_99": true
+        },
+        {
+          "date": "2026-11-25",
+          "return_pct": 0.02,
+          "param_var_99_pct": -1.724,
+          "hist_var_99_pct": -2.118,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-12-03",
+          "return_pct": 0.348,
+          "param_var_99_pct": -1.723,
+          "hist_var_99_pct": -2.118,
+          "breach_param_99": false,
+          "breach_hist_99": false
+        },
+        {
+          "date": "2026-12-10",
+          "return_pct": -2.033,
+          "param_var_99_pct": -1.726,
+          "hist_var_99_pct": -2.118,
+          "breach_param_99": true,
+          "breach_hist_99": false
+        }
+      ]
+    },
+    "stress_replays": {
+      "rate_shock_2022": {
+        "name": "2022 Fed Rate-Shock (Peak-to-Trough)",
+        "start_date": "2022-01-03",
+        "end_date": "2022-10-21",
+        "trading_days": 203,
+        "cumulative_return_pct": -24.22,
+        "cumulative_pnl_usd": -2422048.37,
+        "max_drawdown_pct": -24.49,
+        "max_drawdown_usd": -2448612.73,
+        "trough_date": "2022-10-14",
+        "worst_day_date": "2022-06-13",
+        "worst_day_pct": -3.21,
+        "spy_tlt_correlation": 0.02,
+        "asset_contributions": [
+          {
+            "ticker": "TLT",
+            "weight_pct": 20.0,
+            "asset_cum_return_pct": -36.11,
+            "pnl_contribution_usd": -762192.32,
+            "pnl_contribution_pct": -7.62
+          },
+          {
+            "ticker": "SPY",
+            "weight_pct": 25.0,
+            "asset_cum_return_pct": -20.28,
+            "pnl_contribution_usd": -483582.39,
+            "pnl_contribution_pct": -4.84
+          },
+          {
+            "ticker": "QQQ",
+            "weight_pct": 15.0,
+            "asset_cum_return_pct": -30.43,
+            "pnl_contribution_usd": -458953.49,
+            "pnl_contribution_pct": -4.59
+          },
+          {
+            "ticker": "LQD",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -23.27,
+            "pnl_contribution_usd": -234744.06,
+            "pnl_contribution_pct": -2.35
+          },
+          {
+            "ticker": "EWH",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -22.66,
+            "pnl_contribution_usd": -206406.94,
+            "pnl_contribution_pct": -2.06
+          },
+          {
+            "ticker": "EWS",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -21.78,
+            "pnl_contribution_usd": -202617.18,
+            "pnl_contribution_pct": -2.03
+          },
+          {
+            "ticker": "GLD",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -9.83,
+            "pnl_contribution_usd": -73552.0,
+            "pnl_contribution_pct": -0.74
+          }
+        ]
+      },
+      "covid_2020": {
+        "name": "2020 COVID-19 Liquidity Shock",
+        "start_date": "2020-02-19",
+        "end_date": "2020-03-23",
+        "trading_days": 24,
+        "cumulative_return_pct": -17.71,
+        "cumulative_pnl_usd": -1770692.26,
+        "max_drawdown_pct": -18.74,
+        "max_drawdown_usd": -1874186.54,
+        "trough_date": "2020-03-19",
+        "worst_day_date": "2020-03-12",
+        "worst_day_pct": -6.19,
+        "spy_tlt_correlation": -0.503,
+        "asset_contributions": [
+          {
+            "ticker": "SPY",
+            "weight_pct": 25.0,
+            "asset_cum_return_pct": -33.4,
+            "pnl_contribution_usd": -891364.4,
+            "pnl_contribution_pct": -8.91
+          },
+          {
+            "ticker": "QQQ",
+            "weight_pct": 15.0,
+            "asset_cum_return_pct": -27.23,
+            "pnl_contribution_usd": -419685.94,
+            "pnl_contribution_pct": -4.2
+          },
+          {
+            "ticker": "EWS",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -33.2,
+            "pnl_contribution_usd": -353771.16,
+            "pnl_contribution_pct": -3.54
+          },
+          {
+            "ticker": "EWH",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -24.13,
+            "pnl_contribution_usd": -242358.86,
+            "pnl_contribution_pct": -2.42
+          },
+          {
+            "ticker": "LQD",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -12.42,
+            "pnl_contribution_usd": -115114.79,
+            "pnl_contribution_pct": -1.15
+          },
+          {
+            "ticker": "GLD",
+            "weight_pct": 10.0,
+            "asset_cum_return_pct": -3.05,
+            "pnl_contribution_usd": -22415.89,
+            "pnl_contribution_pct": -0.22
+          },
+          {
+            "ticker": "TLT",
+            "weight_pct": 20.0,
+            "asset_cum_return_pct": 14.23,
+            "pnl_contribution_usd": 274018.77,
+            "pnl_contribution_pct": 2.74
+          }
+        ]
+      },
+      "correlation_regime_shift": {
+        "pre_2022_spy_tlt_corr": -0.407,
+        "year_2022_spy_tlt_corr": 0.085,
+        "post_2022_spy_tlt_corr": 0.1
+      },
+      "rolling_spy_tlt_corr": [
+        {
+          "date": "2019-07-03",
+          "spy_tlt_corr": -0.475
+        },
+        {
+          "date": "2019-07-18",
+          "spy_tlt_corr": -0.395
+        },
+        {
+          "date": "2019-08-01",
+          "spy_tlt_corr": -0.408
+        },
+        {
+          "date": "2019-08-15",
+          "spy_tlt_corr": -0.482
+        },
+        {
+          "date": "2019-08-29",
+          "spy_tlt_corr": -0.564
+        },
+        {
+          "date": "2019-09-13",
+          "spy_tlt_corr": -0.521
+        },
+        {
+          "date": "2019-09-27",
+          "spy_tlt_corr": -0.514
+        },
+        {
+          "date": "2019-10-11",
+          "spy_tlt_corr": -0.475
+        },
+        {
+          "date": "2019-10-25",
+          "spy_tlt_corr": -0.494
+        },
+        {
+          "date": "2019-11-08",
+          "spy_tlt_corr": -0.479
+        },
+        {
+          "date": "2019-11-22",
+          "spy_tlt_corr": -0.466
+        },
+        {
+          "date": "2019-12-09",
+          "spy_tlt_corr": -0.439
+        },
+        {
+          "date": "2019-12-23",
+          "spy_tlt_corr": -0.46
+        },
+        {
+          "date": "2020-01-08",
+          "spy_tlt_corr": -0.467
+        },
+        {
+          "date": "2020-01-23",
+          "spy_tlt_corr": -0.471
+        },
+        {
+          "date": "2020-02-06",
+          "spy_tlt_corr": -0.5
+        },
+        {
+          "date": "2020-02-21",
+          "spy_tlt_corr": -0.46
+        },
+        {
+          "date": "2020-03-06",
+          "spy_tlt_corr": -0.489
+        },
+        {
+          "date": "2020-03-20",
+          "spy_tlt_corr": -0.495
+        },
+        {
+          "date": "2020-04-03",
+          "spy_tlt_corr": -0.494
+        },
+        {
+          "date": "2020-04-20",
+          "spy_tlt_corr": -0.489
+        },
+        {
+          "date": "2020-05-04",
+          "spy_tlt_corr": -0.494
+        },
+        {
+          "date": "2020-05-18",
+          "spy_tlt_corr": -0.497
+        },
+        {
+          "date": "2020-06-02",
+          "spy_tlt_corr": -0.498
+        },
+        {
+          "date": "2020-06-16",
+          "spy_tlt_corr": -0.511
+        },
+        {
+          "date": "2020-06-30",
+          "spy_tlt_corr": -0.516
+        },
+        {
+          "date": "2020-07-15",
+          "spy_tlt_corr": -0.521
+        },
+        {
+          "date": "2020-07-29",
+          "spy_tlt_corr": -0.52
+        },
+        {
+          "date": "2020-08-12",
+          "spy_tlt_corr": -0.513
+        },
+        {
+          "date": "2020-08-26",
+          "spy_tlt_corr": -0.505
+        },
+        {
+          "date": "2020-09-10",
+          "spy_tlt_corr": -0.516
+        },
+        {
+          "date": "2020-09-24",
+          "spy_tlt_corr": -0.467
+        },
+        {
+          "date": "2020-10-08",
+          "spy_tlt_corr": -0.478
+        },
+        {
+          "date": "2020-10-22",
+          "spy_tlt_corr": -0.431
+        },
+        {
+          "date": "2020-11-05",
+          "spy_tlt_corr": -0.379
+        },
+        {
+          "date": "2020-11-19",
+          "spy_tlt_corr": -0.355
+        },
+        {
+          "date": "2020-12-04",
+          "spy_tlt_corr": -0.365
+        },
+        {
+          "date": "2020-12-18",
+          "spy_tlt_corr": -0.27
+        },
+        {
+          "date": "2021-01-05",
+          "spy_tlt_corr": -0.206
+        },
+        {
+          "date": "2021-01-20",
+          "spy_tlt_corr": -0.191
+        },
+        {
+          "date": "2021-02-03",
+          "spy_tlt_corr": -0.161
+        },
+        {
+          "date": "2021-02-18",
+          "spy_tlt_corr": -0.167
+        },
+        {
+          "date": "2021-03-04",
+          "spy_tlt_corr": -0.143
+        },
+        {
+          "date": "2021-03-18",
+          "spy_tlt_corr": -0.096
+        },
+        {
+          "date": "2021-04-01",
+          "spy_tlt_corr": -0.075
+        },
+        {
+          "date": "2021-04-16",
+          "spy_tlt_corr": -0.023
+        },
+        {
+          "date": "2021-04-30",
+          "spy_tlt_corr": -0.005
+        },
+        {
+          "date": "2021-05-14",
+          "spy_tlt_corr": 0.003
+        },
+        {
+          "date": "2021-05-28",
+          "spy_tlt_corr": 0.079
+        },
+        {
+          "date": "2021-06-14",
+          "spy_tlt_corr": 0.127
+        },
+        {
+          "date": "2021-06-28",
+          "spy_tlt_corr": 0.066
+        },
+        {
+          "date": "2021-07-13",
+          "spy_tlt_corr": 0.08
+        },
+        {
+          "date": "2021-07-27",
+          "spy_tlt_corr": -0.012
+        },
+        {
+          "date": "2021-08-10",
+          "spy_tlt_corr": -0.019
+        },
+        {
+          "date": "2021-08-24",
+          "spy_tlt_corr": -0.026
+        },
+        {
+          "date": "2021-09-08",
+          "spy_tlt_corr": -0.085
+        },
+        {
+          "date": "2021-09-22",
+          "spy_tlt_corr": -0.121
+        },
+        {
+          "date": "2021-10-06",
+          "spy_tlt_corr": -0.088
+        },
+        {
+          "date": "2021-10-20",
+          "spy_tlt_corr": -0.124
+        },
+        {
+          "date": "2021-11-03",
+          "spy_tlt_corr": -0.137
+        },
+        {
+          "date": "2021-11-17",
+          "spy_tlt_corr": -0.222
+        },
+        {
+          "date": "2021-12-02",
+          "spy_tlt_corr": -0.321
+        },
+        {
+          "date": "2021-12-16",
+          "spy_tlt_corr": -0.355
+        },
+        {
+          "date": "2021-12-31",
+          "spy_tlt_corr": -0.335
+        },
+        {
+          "date": "2022-01-14",
+          "spy_tlt_corr": -0.284
+        },
+        {
+          "date": "2022-01-31",
+          "spy_tlt_corr": -0.244
+        },
+        {
+          "date": "2022-02-14",
+          "spy_tlt_corr": -0.21
+        },
+        {
+          "date": "2022-03-01",
+          "spy_tlt_corr": -0.22
+        },
+        {
+          "date": "2022-03-15",
+          "spy_tlt_corr": -0.232
+        },
+        {
+          "date": "2022-03-29",
+          "spy_tlt_corr": -0.225
+        },
+        {
+          "date": "2022-04-12",
+          "spy_tlt_corr": -0.187
+        },
+        {
+          "date": "2022-04-27",
+          "spy_tlt_corr": -0.167
+        },
+        {
+          "date": "2022-05-11",
+          "spy_tlt_corr": -0.092
+        },
+        {
+          "date": "2022-05-25",
+          "spy_tlt_corr": -0.172
+        },
+        {
+          "date": "2022-06-09",
+          "spy_tlt_corr": -0.101
+        },
+        {
+          "date": "2022-06-24",
+          "spy_tlt_corr": -0.051
+        },
+        {
+          "date": "2022-07-11",
+          "spy_tlt_corr": -0.06
+        },
+        {
+          "date": "2022-07-25",
+          "spy_tlt_corr": -0.045
+        },
+        {
+          "date": "2022-08-08",
+          "spy_tlt_corr": -0.031
+        },
+        {
+          "date": "2022-08-22",
+          "spy_tlt_corr": 0.002
+        },
+        {
+          "date": "2022-09-06",
+          "spy_tlt_corr": 0.024
+        },
+        {
+          "date": "2022-09-20",
+          "spy_tlt_corr": 0.023
+        },
+        {
+          "date": "2022-10-04",
+          "spy_tlt_corr": 0.093
+        },
+        {
+          "date": "2022-10-18",
+          "spy_tlt_corr": 0.075
+        },
+        {
+          "date": "2022-11-01",
+          "spy_tlt_corr": 0.059
+        },
+        {
+          "date": "2022-11-15",
+          "spy_tlt_corr": 0.135
+        },
+        {
+          "date": "2022-11-30",
+          "spy_tlt_corr": 0.198
+        },
+        {
+          "date": "2022-12-14",
+          "spy_tlt_corr": 0.143
+        },
+        {
+          "date": "2022-12-29",
+          "spy_tlt_corr": 0.219
+        },
+        {
+          "date": "2023-01-13",
+          "spy_tlt_corr": 0.246
+        },
+        {
+          "date": "2023-01-30",
+          "spy_tlt_corr": 0.225
+        },
+        {
+          "date": "2023-02-13",
+          "spy_tlt_corr": 0.238
+        },
+        {
+          "date": "2023-02-28",
+          "spy_tlt_corr": 0.26
+        },
+        {
+          "date": "2023-03-14",
+          "spy_tlt_corr": 0.22
+        },
+        {
+          "date": "2023-03-28",
+          "spy_tlt_corr": 0.183
+        },
+        {
+          "date": "2023-04-12",
+          "spy_tlt_corr": 0.12
+        },
+        {
+          "date": "2023-04-26",
+          "spy_tlt_corr": 0.136
+        },
+        {
+          "date": "2023-05-10",
+          "spy_tlt_corr": 0.124
+        },
+        {
+          "date": "2023-05-24",
+          "spy_tlt_corr": 0.014
+        },
+        {
+          "date": "2023-06-08",
+          "spy_tlt_corr": -0.017
+        },
+        {
+          "date": "2023-06-23",
+          "spy_tlt_corr": -0.055
+        },
+        {
+          "date": "2023-07-10",
+          "spy_tlt_corr": -0.067
+        },
+        {
+          "date": "2023-07-24",
+          "spy_tlt_corr": -0.036
+        },
+        {
+          "date": "2023-08-07",
+          "spy_tlt_corr": -0.039
+        },
+        {
+          "date": "2023-08-21",
+          "spy_tlt_corr": -0.061
+        },
+        {
+          "date": "2023-09-05",
+          "spy_tlt_corr": -0.098
+        },
+        {
+          "date": "2023-09-19",
+          "spy_tlt_corr": 0.045
+        },
+        {
+          "date": "2023-10-03",
+          "spy_tlt_corr": 0.122
+        },
+        {
+          "date": "2023-10-17",
+          "spy_tlt_corr": 0.142
+        },
+        {
+          "date": "2023-10-31",
+          "spy_tlt_corr": 0.234
+        },
+        {
+          "date": "2023-11-14",
+          "spy_tlt_corr": 0.345
+        },
+        {
+          "date": "2023-11-29",
+          "spy_tlt_corr": 0.356
+        },
+        {
+          "date": "2023-12-13",
+          "spy_tlt_corr": 0.369
+        },
+        {
+          "date": "2023-12-28",
+          "spy_tlt_corr": 0.371
+        },
+        {
+          "date": "2024-01-12",
+          "spy_tlt_corr": 0.347
+        },
+        {
+          "date": "2024-01-29",
+          "spy_tlt_corr": 0.331
+        },
+        {
+          "date": "2024-02-12",
+          "spy_tlt_corr": 0.315
+        },
+        {
+          "date": "2024-02-27",
+          "spy_tlt_corr": 0.318
+        },
+        {
+          "date": "2024-03-12",
+          "spy_tlt_corr": 0.293
+        },
+        {
+          "date": "2024-03-26",
+          "spy_tlt_corr": 0.286
+        },
+        {
+          "date": "2024-04-10",
+          "spy_tlt_corr": 0.264
+        },
+        {
+          "date": "2024-04-24",
+          "spy_tlt_corr": 0.258
+        },
+        {
+          "date": "2024-05-08",
+          "spy_tlt_corr": 0.235
+        },
+        {
+          "date": "2024-05-22",
+          "spy_tlt_corr": 0.193
+        },
+        {
+          "date": "2024-06-06",
+          "spy_tlt_corr": 0.223
+        },
+        {
+          "date": "2024-06-21",
+          "spy_tlt_corr": 0.215
+        },
+        {
+          "date": "2024-07-08",
+          "spy_tlt_corr": 0.249
+        },
+        {
+          "date": "2024-07-22",
+          "spy_tlt_corr": 0.233
+        },
+        {
+          "date": "2024-08-05",
+          "spy_tlt_corr": 0.156
+        },
+        {
+          "date": "2024-08-19",
+          "spy_tlt_corr": 0.077
+        },
+        {
+          "date": "2024-09-03",
+          "spy_tlt_corr": 0.029
+        },
+        {
+          "date": "2024-09-17",
+          "spy_tlt_corr": 0.046
+        },
+        {
+          "date": "2024-10-01",
+          "spy_tlt_corr": 0.021
+        },
+        {
+          "date": "2024-10-15",
+          "spy_tlt_corr": -0.011
+        },
+        {
+          "date": "2024-10-29",
+          "spy_tlt_corr": -0.015
+        },
+        {
+          "date": "2024-11-12",
+          "spy_tlt_corr": -0.088
+        },
+        {
+          "date": "2024-11-26",
+          "spy_tlt_corr": -0.115
+        },
+        {
+          "date": "2024-12-11",
+          "spy_tlt_corr": -0.125
+        },
+        {
+          "date": "2024-12-26",
+          "spy_tlt_corr": -0.06
+        },
+        {
+          "date": "2025-01-13",
+          "spy_tlt_corr": -0.061
+        },
+        {
+          "date": "2025-01-28",
+          "spy_tlt_corr": -0.088
+        },
+        {
+          "date": "2025-02-11",
+          "spy_tlt_corr": 0.032
+        },
+        {
+          "date": "2025-02-26",
+          "spy_tlt_corr": -0.012
+        },
+        {
+          "date": "2025-03-12",
+          "spy_tlt_corr": 0.043
+        },
+        {
+          "date": "2025-03-26",
+          "spy_tlt_corr": 0.014
+        },
+        {
+          "date": "2025-04-09",
+          "spy_tlt_corr": 0.008
+        },
+        {
+          "date": "2025-04-24",
+          "spy_tlt_corr": 0.127
+        },
+        {
+          "date": "2025-05-08",
+          "spy_tlt_corr": 0.125
+        },
+        {
+          "date": "2025-05-22",
+          "spy_tlt_corr": 0.154
+        },
+        {
+          "date": "2025-06-06",
+          "spy_tlt_corr": 0.155
+        },
+        {
+          "date": "2025-06-23",
+          "spy_tlt_corr": 0.148
+        },
+        {
+          "date": "2025-07-08",
+          "spy_tlt_corr": 0.134
+        },
+        {
+          "date": "2025-07-22",
+          "spy_tlt_corr": 0.117
+        },
+        {
+          "date": "2025-08-05",
+          "spy_tlt_corr": 0.11
+        },
+        {
+          "date": "2025-08-19",
+          "spy_tlt_corr": 0.09
+        },
+        {
+          "date": "2025-09-03",
+          "spy_tlt_corr": 0.112
+        },
+        {
+          "date": "2025-09-17",
+          "spy_tlt_corr": 0.15
+        },
+        {
+          "date": "2025-10-01",
+          "spy_tlt_corr": 0.167
+        },
+        {
+          "date": "2025-10-15",
+          "spy_tlt_corr": 0.064
+        },
+        {
+          "date": "2025-10-29",
+          "spy_tlt_corr": -0.067
+        },
+        {
+          "date": "2025-11-12",
+          "spy_tlt_corr": 0.009
+        },
+        {
+          "date": "2025-11-26",
+          "spy_tlt_corr": -0.077
+        },
+        {
+          "date": "2025-12-11",
+          "spy_tlt_corr": -0.035
+        },
+        {
+          "date": "2025-12-26",
+          "spy_tlt_corr": -0.019
+        },
+        {
+          "date": "2026-01-12",
+          "spy_tlt_corr": -0.033
+        },
+        {
+          "date": "2026-01-27",
+          "spy_tlt_corr": 0.031
+        },
+        {
+          "date": "2026-02-10",
+          "spy_tlt_corr": 0.067
+        },
+        {
+          "date": "2026-02-25",
+          "spy_tlt_corr": -0.007
+        },
+        {
+          "date": "2026-03-11",
+          "spy_tlt_corr": -0.018
+        },
+        {
+          "date": "2026-03-25",
+          "spy_tlt_corr": 0.099
+        },
+        {
+          "date": "2026-04-09",
+          "spy_tlt_corr": 0.125
+        },
+        {
+          "date": "2026-04-23",
+          "spy_tlt_corr": 0.249
+        },
+        {
+          "date": "2026-05-07",
+          "spy_tlt_corr": 0.276
+        },
+        {
+          "date": "2026-05-21",
+          "spy_tlt_corr": 0.344
+        },
+        {
+          "date": "2026-06-05",
+          "spy_tlt_corr": 0.362
+        },
+        {
+          "date": "2026-06-22",
+          "spy_tlt_corr": 0.355
+        },
+        {
+          "date": "2026-07-07",
+          "spy_tlt_corr": 0.32
+        },
+        {
+          "date": "2026-07-21",
+          "spy_tlt_corr": 0.324
+        },
+        {
+          "date": "2026-08-04",
+          "spy_tlt_corr": 0.32
+        },
+        {
+          "date": "2026-08-18",
+          "spy_tlt_corr": 0.416
+        },
+        {
+          "date": "2026-09-01",
+          "spy_tlt_corr": 0.438
+        },
+        {
+          "date": "2026-09-16",
+          "spy_tlt_corr": 0.431
+        },
+        {
+          "date": "2026-09-30",
+          "spy_tlt_corr": 0.453
+        },
+        {
+          "date": "2026-10-14",
+          "spy_tlt_corr": 0.413
+        },
+        {
+          "date": "2026-10-28",
+          "spy_tlt_corr": 0.328
+        },
+        {
+          "date": "2026-11-11",
+          "spy_tlt_corr": 0.238
+        },
+        {
+          "date": "2026-11-25",
+          "spy_tlt_corr": 0.103
+        },
+        {
+          "date": "2026-12-10",
+          "spy_tlt_corr": -0.017
+        }
+      ]
+    }
+  },
+  "sha256": "61257afa57fa2d5e93a63936ca9d5f2d4695ce2e5f84177083aa6548dc714e69"
+}
