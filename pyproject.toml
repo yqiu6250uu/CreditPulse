@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "creditpulse"
-version = "1.0.0"
-description = "Corporate Credit Stress-Testing, Merton PD/EL & Multi-Asset Market VaR/CVaR Engine"
+version = "2.0.0"
+description = "Wholesale Credit Risk, IFRS 9 ECL, Basel III IRB, Vasicek Credit VaR & Market VaR Engine"
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "Yuqi Qiu", email = "yqiu6250@gmail.com" }]

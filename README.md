@@ -1,68 +1,73 @@
-# CreditPulse: Corporate Credit Stress-Testing & Market VaR Engine
+# CreditPulse: Wholesale Credit Risk, IFRS 9 ECL, Basel III IRB & Market VaR Engine
 
-CreditPulse is a Python risk analytics toolkit built on audited SEC EDGAR 10-K filings and 2019–2026 daily market data. It combines two workflows that wholesale banking and risk desks run side by side: borrower-level cash-flow stress testing with structural default modelling, and multi-asset portfolio Value at Risk (VaR), Expected Shortfall (CVaR), and backtesting.
+CreditPulse is a Python quantitative risk analytics toolkit built on audited SEC EDGAR 10-K filings (8 cross-sector corporate borrowers representing an illustrative $4.0B wholesale loan book) and 2019–2026 daily market data. It connects three workflows run by wholesale banking credit and enterprise risk teams: borrower-level cash-flow spreading and structural default modelling, portfolio-level credit capital and IFRS 9 provisioning (Vasicek Gaussian copula Credit VaR, Euler risk attribution, Basel III IRB RWA), and multi-asset market VaR backtesting under macro rate shocks.
 
 Live interactive edition inside EquityLens: https://equitylens-portfolio-v01.pages.dev/credit-lab
 
-## What the numbers actually show
+## Key empirical findings
 
-Four analytical findings stand out from running the models on current filings and market history:
-
-1. **Headline Net Debt/EBITDA can hide immediate debt-service weakness.** Intel (`INTC`, FY2025 10-K) reports $46.6B of total debt against $37.4B of cash and short-term investments, which produces a modest 1.07x Net Debt/EBITDA ratio. Once $2.3B of cash taxes and $6.3B of maintenance capex are deducted from $8.5B of EBITDA, base-case CFADS turns slightly negative (-$98M, DSCR -0.03x) because GAAP operating income is already negative (-$2.2B) while fab investment consumes cash.
-2. **Operating leverage turns a -20% revenue decline into a covenant breach for thin-margin and heavily levered borrowers.** Delta Air Lines (`DAL`, FY2025) passes base-case banking covenants at 1.09x Net Debt/EBITDA and 1.48x DSCR. With fixed operating costs near 48% of cash OpEx, a -20% revenue shock combined with +200 bps refinancing stress reduces EBITDA by 84% ($8.27B to $1.32B) and pushes DSCR to -1.05x. Oracle (`ORCL`, FY2026) carries $129.5B of total debt tied to AI data-center buildout; it absorbs a standalone +200 bps rate shock (1.52x DSCR), but a simultaneous -20% revenue contraction raises Net Debt/EBITDA from 3.46x to 5.23x and pushes DSCR below 1.0x to 0.94x. Microsoft (`MSFT`, FY2026) remains net cash and stays above 5.2x DSCR even under a -40% revenue collapse.
-3. **Accounting Z-scores and structural Merton models disagree on deferred-revenue and buyback-heavy balance sheets.** Delta's negative working capital reflects prepaid ticket liabilities rather than illiquidity, and Oracle's negative retained earnings reflect cumulative share repurchases. Both pull book-oriented Altman scores down even while equity markets imply healthy base-case Merton Distance-to-Default (6.11 sigma for DAL, 3.14 sigma for ORCL). Reading structural market signals alongside cash-flow spreading avoids over-reliance on any single indicator.
-4. **Normal parametric VaR failed during the 2022 rate shock because equity-bond diversification broke.** On a $10M APAC/US multi-asset portfolio (`SPY` 25%, `QQQ` 15%, `EWH` 10%, `EWS` 10%, `TLT` 20%, `LQD` 10%, `GLD` 10%) over 1,997 trading days (2019-01-03 to 2026-12-11), realized returns show excess kurtosis of 9.29. One-day 99% Historical CVaR is 3.10% ($309,890), compared with 1.77% ($176,510) for 99% Parametric Normal VaR. During the 2022 Fed tightening cycle, rolling 250-day 99% Parametric VaR recorded 15 exceptions in 251 days against 2.5 expected (Kupiec LR = 29.29, p < 0.0001, Basel Red Zone). Between January 3 and October 21, 2022, the portfolio fell 24.22% (-$2.42M), with long-duration Treasuries (`TLT`, -36.1%, -$762K contribution) posting the single largest dollar loss as `SPY`-`TLT` correlation flipped from -0.41 (2019-2021) to +0.09 (2022).
+1. **Headline Net Debt/EBITDA hides immediate cash-flow fragility.** Intel (`INTC`, FY2025) reports $46.6B of total debt against $37.4B of cash and short-term investments (1.07x Net Debt/EBITDA), yet base-case CFADS turns negative (-$98M, DSCR -0.03x) once $2.3B of cash taxes and $6.3B of maintenance capex are deducted from $8.5B of EBITDA. Boeing (`BA`, FY2025) posts a 0.29x base-case DSCR as $6.2B of EBITDA faces $2.8B in interest and $8.4B in next-12-month debt maturities.
+2. **Operating leverage drives abrupt covenant breaches under a -20% revenue and +200 bps rate shock.** Oracle (`ORCL`, FY2026, $129.5B debt) absorbs a standalone +200 bps shock (1.52x DSCR) but drops to 0.94x DSCR and 5.23x Net Debt/EBITDA when revenue contracts 20%. Delta (`DAL`, FY2025) flips from 1.48x to -1.05x DSCR, and AT&T (`T`, FY2025, $158.2B debt) compresses from 1.15x to 0.45x DSCR. Microsoft (`MSFT`, 8.71x stressed DSCR) and Exxon Mobil (`XOM`, 1.12x stressed DSCR) retain positive debt coverage throughout moderate stress.
+3. **Single-name concentration forces economic capital well above Basel III IRB Pillar 1.** In a 50,000-path Vasicek one-factor Gaussian copula simulation with Basel CRE31 asset correlations $R(PD)$ and systematic wrong-way downturn LGD, moderate-stress portfolio Expected Loss is $123.1M, 99.0% Credit VaR is $893M, and 99.9% Credit VaR reaches $1,365M (99.9% Credit ES $1,558M). Implied economic capital ($1,242M UL) exceeds the infinitely granular Basel III IRB Pillar 1 capital charge ($453M) by +$789M (rising to +$1,299M under crisis correlation $\rho = 0.35$). Euler decomposition shows five stressed borrowers (`INTC` 22.1%, `BA` 17.9%, `ORCL` 16.9%, `T` 16.4%, `DAL` 15.6%) generate 88.9% of 99% tail Expected Shortfall from 62.5% of book exposure.
+4. **IFRS 9 Stage 2 migration creates a +152% provision cliff, while Basel III IRB RWA is sharply procyclical.** Across weighted macro regimes (50% Base, 20% Rate Shock, 20% Moderate, 10% Severe over a 3-year lifetime horizon), SICR Stage 1-to-Stage 2/3 transitions raise probability-weighted ECL from $71.8M (12-month baseline) to $180.9M (+$109.1M cliff effect, 452 bps of EAD). Portfolio Basel III IRB RWA rises from $3,410M (85.2% average risk weight) in Base Case to $5,664M (+66.1%) in Moderate Stress and $8,647M (+153.6%) in Severe Stress.
+5. **The same rate-shock regime breaks trading-book Normal VaR.** On a $10M APAC/US multi-asset portfolio (`SPY`, `QQQ`, `EWH`, `EWS`, `TLT`, `LQD`, `GLD`) over 1,997 trading days (2019–2026, excess kurtosis 9.29), 99% Historical CVaR is 3.10% ($309,890) versus 1.77% ($176,510) for Normal Parametric VaR. During the 2022 Fed tightening cycle, rolling 250-day 99% Parametric VaR logged 15 exceptions in 251 days against 2.5 expected (Kupiec LR = 29.29, p < 0.0001, Basel Red Zone) as `SPY`-`TLT` correlation flipped from -0.41 to +0.09 and the portfolio drew down 24.22% (-$2.42M).
 
 ## Visual outputs
 
-### Corporate credit spreading and covenant stress
+### Corporate credit spreading and covenant stress (8 SEC 10-K borrowers)
 ![Corporate credit stress test](outputs/charts/01_corporate_credit_stress.png)
 
-### Structural Merton Distance-to-Default and Expected Loss
+### Structural Merton Distance-to-Default and single-facility Expected Loss
 ![Merton DD and Expected Loss](outputs/charts/02_merton_dd_expected_loss.png)
 
-### Multi-asset return tail distribution (99% VaR vs. CVaR)
-![Market VaR distribution](outputs/charts/03_market_var_distribution.png)
+### 50,000-path Vasicek copula Credit VaR and Euler concentration decomposition
+![Portfolio Credit VaR and concentration](outputs/charts/05_portfolio_credit_var_and_concentration.png)
 
-### Rolling 250-day Kupiec POF backtest and 2022 Fed rate-shock replay
+### IFRS 9 multi-scenario ECL cliff effect and Basel III IRB RWA procyclicality
+![IFRS 9 ECL and Basel III IRB RWA](outputs/charts/06_ifrs9_ecl_and_basel_rwa.png)
+
+### Trading-book return tail distribution and 2022 rate-shock Kupiec backtest
+![Market VaR distribution](outputs/charts/03_market_var_distribution.png)
 ![Kupiec backtest and 2022 replay](outputs/charts/04_kupiec_backtest_and_2022_replay.png)
 
 ## Quantitative methodology
 
-### Module 1: Corporate credit stress testing and Expected Loss (`src/creditpulse/credit/`)
+### Module 1: Borrower credit spreading and structural default (`src/creditpulse/credit/`)
 
-- **Audited SEC ingestion (`sec_loader.py`):** Pulls SEC EDGAR XBRL CompanyFacts for `INTC` (FY2025), `ORCL` (FY2026), `DAL` (FY2025), and `MSFT` (FY2026), reconciling issuer-specific debt, interest, capex, and 12-month principal maturity tags directly against filed 10-K statements.
-- **Cash-flow spreading (`spreading.py`):** Computes `CFADS = EBITDA - Cash Taxes - Maintenance CapEx - Delta Working Capital`, `ICR = EBITDA / Interest`, `Net Debt / EBITDA`, and `DSCR = CFADS / (Interest + Scheduled Principal Due)`. Bank covenant redlines flag `ICR < 3.0x`, `Net Debt / EBITDA > 4.0x`, and `DSCR < 1.20x` (critical shortfall below `1.00x`).
-- **Downside stress transmission (`stress.py`):** Applies operating leverage so fixed cash operating costs remain rigid while variable costs scale with `-20%` and `-40%` revenue shocks. Interest-rate shocks (`+200 bps`) reprice the exposed floating-rate and near-term refinancing debt slice, and cash taxes adjust continuously with stressed EBT (floored at zero on losses, with conservative revenue scaling when base consolidated EBT is already negative).
-- **Default probability and Expected Loss (`default_models.py`):**
-  - Solves the two-equation Black-Scholes-Merton structural system in log-space via `scipy.optimize.root` to recover implied asset value $V_A$, asset volatility $\sigma_A$, and 1-year Distance-to-Default $DD$ relative to the KMV default point ($D = \text{ST Debt} + 0.5 \times \text{LT Debt}$).
-  - Computes public-company Altman Z-scores mapped to S&P empirical 1-year default curves, blends structural and fundamental PD signals with a DSCR shortfall surcharge, and calculates `EL = PD * LGD * EAD` on an illustrative $500M credit facility with Basel downturn LGD add-ons (+5% moderate stress, +10% severe stress) and IFRS 9 Stage 1/2/3 migration logic.
+- **Audited SEC EDGAR ingestion (`sec_loader.py`):** Pulls SEC EDGAR XBRL CompanyFacts for 8 cross-sector corporates (`INTC`, `ORCL`, `DAL`, `MSFT`, `BA`, `T`, `XOM`, `WMT`), selecting the latest FY2025/FY2026 10-K tags with full provenance and reconciling next-12-month debt maturities, interest, D&A, and cash taxes.
+- **Cash-flow spreading and stress (`spreading.py`, `stress.py`):** Computes `CFADS = EBITDA - Cash Taxes - Maintenance CapEx - Delta Working Capital`, `ICR`, `Net Debt / EBITDA`, and `DSCR` under fixed-cost operating leverage shocks (-20% and -40% revenue) and exposed-debt rate repricing (+200 bps).
+- **Structural Merton DD and Altman Z (`default_models.py`):** Solves the two-equation Black-Scholes-Merton system in log-space via `scipy.optimize.root` to recover asset value $V_A$, asset volatility $\sigma_A$, and KMV Distance-to-Default relative to $D = \text{ST Debt} + 0.5 \times \text{LT Debt}$, blended with S&P-calibrated Altman Z/Z-Public scores and downturn LGD add-ons (+5% moderate, +10% severe).
 
-### Module 2: Market risk VaR, CVaR, Kupiec POF, and stress replay (`src/creditpulse/market/`)
+### Module 2: Portfolio Credit VaR, IFRS 9 ECL & Basel III IRB (`src/creditpulse/credit/portfolio_credit.py`)
 
-- **Three VaR and CVaR engines (`var_engine.py`):** Calculates 1-day and 10-day ($\sqrt{10}$) 95% and 99% VaR and Expected Shortfall using Historical Simulation, Parametric Variance-Covariance, 10,000-path correlated Normal Monte Carlo (Cholesky factorization of the empirical covariance matrix, `seed=42`), and a fat-tail Student-t ($\nu=5$) Monte Carlo benchmark, plus Euler risk contributions per asset.
-- **Out-of-sample validation (`backtest.py`):** Runs a strict look-ahead-free 250-day rolling backtest across 1,747 trading days (2020-2026) and evaluates exceedance counts with the Kupiec Proportion of Failures likelihood-ratio test ($LR_{POF} \sim \chi^2_1$) and Basel 99% traffic-light zones.
-- **Historical stress replay (`stress_replay.py`):** Replays the 2022 Fed rate-shock drawdown (`2022-01-03` to `2022-10-21`) and the 2020 COVID-19 liquidity shock (`2020-02-19` to `2020-03-23`), decomposing compounded dollar P&L by asset and tracking the 126-day rolling `SPY`-`TLT` correlation shift.
+- **Basel III Corporate IRB (BCBS CRE31.5):** Computes PD-dependent asset correlation $R(PD) \in [0.12, 0.24]$, maturity adjustment ($M = 2.5$ years), 5 bps PD floor, capital charge $K$, Risk-Weighted Assets ($RWA = 12.5 \times K \times EAD$), and Pillar 1 capital across all four macro regimes.
+- **IFRS 9 probability-weighted ECL:** Evaluates 12-month ECL (Stage 1) versus survival-adjusted 3-year cumulative Lifetime ECL (Stage 2/3 after SICR breach) discounted at effective interest rate across weighted macro scenarios (50% / 20% / 20% / 10%) to isolate the accounting provision cliff effect.
+- **50,000-path Vasicek one-factor Gaussian copula Monte Carlo:** Simulates correlated defaults ($Z_i = \sqrt{R_i}Y + \sqrt{1-R_i}\varepsilon_i$) paired with systematic wrong-way probit-normal LGD ($\mathbb{E}[\text{LGD}_i] = \mu_{\text{LGD},i}$ unconditionally, rising when systematic factor $Y < 0$). Computes 95%/99%/99.9% Credit VaR, Credit Expected Shortfall, Basel ASRF concentration add-on, and exact additive Euler tail risk contributions ($\mathbb{E}[L_i \mid L_{\text{port}} \ge \text{VaR}_{99}]$).
+
+### Module 3: Multi-asset market VaR, Kupiec POF & stress replay (`src/creditpulse/market/`)
+
+- **VaR/CVaR engines (`var_engine.py`):** Computes 1-day and 10-day 95%/99% Historical, Parametric Normal, 10,000-path Cholesky Normal Monte Carlo, and Student-t ($\nu=5$) Monte Carlo VaR and Expected Shortfall with Euler asset contributions.
+- **Validation and replay (`backtest.py`, `stress_replay.py`):** Runs a look-ahead-free 250-day rolling backtest across 1,747 days with Kupiec POF likelihood-ratio testing ($LR_{POF} \sim \chi^2_1$), Basel traffic-light zones, and 2022 Fed rate-shock and 2020 COVID-19 P&L attribution.
 
 ## Repository structure
 
 ```text
 CreditPulse/
-├── data/processed/            # Frozen audited SEC 10-K financials & 2019-2026 daily ETF prices
+├── data/processed/            # Frozen audited SEC 10-K financials (8 issuers) & 2019-2026 ETF prices
 ├── outputs/
-│   ├── charts/                # Four publication-grade PNG figures
-│   └── reports/               # SHA-256 verified JSON snapshot powering EquityLens /credit-lab
+│   ├── charts/                # Six publication-grade PNG figures
+│   └── reports/               # SHA-256 verified v2.0 JSON snapshot
 ├── scripts/
 │   ├── fetch_sec_financials.py
 │   ├── fetch_market_data.py
 │   ├── run_credit_spreading.py
 │   └── run_all.py
 ├── src/creditpulse/
-│   ├── credit/                # spreading.py, stress.py, default_models.py
+│   ├── credit/                # spreading.py, stress.py, default_models.py, portfolio_credit.py
 │   ├── market/                # var_engine.py, backtest.py, stress_replay.py
 │   ├── data/                  # sec_loader.py, market_loader.py
 │   └── viz/                   # charts.py
-└── tests/                     # pytest unit verification (BSM residuals, VaR/CVaR, Kupiec POF)
+└── tests/                     # 11 pytest unit tests (spreading, Merton, Basel IRB, IFRS 9, Vasicek, Kupiec)
 ```
 
 ## Reproducing locally
@@ -71,20 +76,20 @@ CreditPulse/
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -e ".[dev]"
 
-# Run unit tests
+# Run full unit test suite (11 tests)
 .venv/bin/pytest -v
 
-# Re-run full deterministic pipeline (regenerates charts and SHA-256 snapshot)
+# Re-run deterministic pipeline (regenerates all 6 charts and SHA-256 snapshot)
 .venv/bin/python scripts/run_all.py
 ```
 
 ## Scope and limitations
 
-- Corporate credit outputs use consolidated annual 10-K filings and stylized capital-structure parameters (floating/refinancing ratios, sector maintenance-capex ratios, and a $500M illustrative facility EAD). Real credit underwriting requires debt-footnote covenant schedules, revolver availability, and legal-entity subordination analysis.
-- Merton Distance-to-Default relies on observed equity volatility, which can understate credit risk during equity valuation bubbles and overstate risk during temporary market selloffs.
-- Market VaR uses USD-listed ETFs (`EWH`, `EWS`, `SPY`, `QQQ`, `TLT`, `LQD`, `GLD`) to eliminate cross-exchange holiday misalignment; unhedged local-currency FX exposures would require explicit FX risk factors.
+- Borrower spreading uses consolidated annual 10-K filings and stylized facility parameters ($500M uniform EAD per borrower, sector fixed-cost shares, and stylized debt-repricing slices). Live credit underwriting requires debt-footnote maturity ladders, revolver undrawn commitments, and subsidiary structural subordination analysis.
+- Single-factor Gaussian copula models capture average systematic correlation but can understate joint tail dependence compared with Student-t copulas; the crisis-correlation stress run ($\rho = 0.35$) provides a transparent sensitivity bound.
+- Market VaR uses USD-listed ETFs (`EWH`, `EWS`, `SPY`, `QQQ`, `TLT`, `LQD`, `GLD`) to eliminate cross-exchange holiday gaps; unhedged local-currency books require explicit FX risk factors.
 
 ## Author
 
 Yuqi Qiu | MSc Political Economy of Late Development, LSE | BSc Political Economy, KCL  
-Independent financial research and quantitative risk portfolio: https://equitylens-portfolio-v01.pages.dev/
+Portfolio & Research Hub: https://equitylens-portfolio-v01.pages.dev/

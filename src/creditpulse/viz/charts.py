@@ -67,7 +67,13 @@ def plot_corporate_credit_stress(credit_suite: list[dict[str, Any]], out_path: P
         for row in credit_suite
     ])
 
-    tickers = ["INTC", "ORCL", "DAL", "MSFT"]
+    # Dynamically rank borrowers by Moderate-Stress DSCR (most fragile on left, fortress on right)
+    mod_order = (
+        df[df["scenario"] == "Moderate Stress (-20% Rev, +200 bps)"]
+        .sort_values("dscr", ascending=True)["ticker"]
+        .tolist()
+    )
+    tickers = mod_order if mod_order else df["ticker"].drop_duplicates().tolist()
     scenarios = [
         ("Base Case", NAVY),
         ("Rate Shock (+200 bps)", TEAL),
@@ -75,31 +81,31 @@ def plot_corporate_credit_stress(credit_suite: list[dict[str, Any]], out_path: P
         ("Severe Stress (-40% Rev, +200 bps)", CRIMSON),
     ]
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.5, 5.4))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.5, 5.6))
     x = np.arange(len(tickers))
     width = 0.19
 
-    # Panel A: DSCR (capped visually at 6.5x for MSFT clarity, with exact label annotated)
+    # Panel A: DSCR (capped visually at 6.5x for MSFT/XOM clarity, with exact label annotated)
     for idx, (sc_name, color) in enumerate(scenarios):
         sub = df[df["scenario"] == sc_name].set_index("ticker").reindex(tickers)
         vals = sub["dscr"].to_numpy(dtype=float)
         capped = np.clip(vals, -4.5, 6.5)
         bars = ax1.bar(x + (idx - 1.5) * width, capped, width=width, label=sc_name, color=color, edgecolor="white", linewidth=0.5)
         for t_name, bar, raw_v in zip(tickers, bars, vals):
-            show_label = (idx in (0, 3)) if t_name == "MSFT" else (idx in (0, 2, 3))
+            show_label = idx in (0, 2)
             if show_label:
                 y_pos = bar.get_height() + (0.28 if raw_v >= 0 else -0.34)
                 lbl = f"{0.0 if abs(raw_v) < 0.05 else raw_v:.1f}x"
-                ax1.text(bar.get_x() + bar.get_width() / 2, y_pos, lbl, ha="center", va="center", fontsize=7.8, color=NAVY, fontweight="bold")
+                ax1.text(bar.get_x() + bar.get_width() / 2, y_pos, lbl, ha="center", va="center", fontsize=7.0, color=NAVY, fontweight="bold")
 
     ax1.axhline(1.20, color=AMBER, linestyle="--", linewidth=1.2, label="Lock-Up Covenant (1.20x)")
     ax1.axhline(1.00, color=CRIMSON, linestyle=":", linewidth=1.3, label="Cash Shortfall (1.00x)")
     ax1.axhline(0.0, color="#666666", linewidth=0.8)
     ax1.set_xticks(x)
     ax1.set_xticklabels(tickers, fontweight="bold")
-    ax1.set_ylim(-4.8, 7.8)
+    ax1.set_ylim(-5.0, 7.8)
     ax1.set_ylabel("DSCR (CFADS / Total Debt Service, capped at 6.5x)")
-    ax1.set_title("Operating Leverage Breaks ORCL & DAL DSCR Under -20% Shock")
+    ax1.set_title("Operating Leverage Breaks Fragile Borrowers Under -20% Shock")
     _clean_spines(ax1)
 
     # Panel B: ICR (EBITDA / Interest, capped view for readability)
@@ -109,11 +115,11 @@ def plot_corporate_credit_stress(credit_suite: list[dict[str, Any]], out_path: P
         capped = np.clip(vals, -6.5, 16.0)
         bars = ax2.bar(x + (idx - 1.5) * width, capped, width=width, label=sc_name, color=color, edgecolor="white", linewidth=0.5)
         for t_name, bar, raw_v in zip(tickers, bars, vals):
-            show_label = (idx in (0, 3)) if t_name == "MSFT" else (idx in (0, 2, 3))
+            show_label = (idx == 0) if raw_v >= 30 else (idx in (0, 2))
             if show_label:
-                y_pos = bar.get_height() + (0.65 if raw_v >= 0 else -0.68)
-                lbl = f"{raw_v:.1f}x"
-                ax2.text(bar.get_x() + bar.get_width() / 2, y_pos, lbl, ha="center", va="center", fontsize=7.8, color=NAVY, fontweight="bold")
+                y_pos = bar.get_height() + (0.70 if raw_v >= 0 else -0.72)
+                lbl = f"{raw_v:.1f}x" if abs(raw_v) < 25 else f"{raw_v:.0f}x"
+                ax2.text(bar.get_x() + bar.get_width() / 2, y_pos, lbl, ha="center", va="center", fontsize=7.0, color=NAVY, fontweight="bold")
 
     ax2.axhline(3.0, color=AMBER, linestyle="--", linewidth=1.2, label="IG Warning Redline (3.0x)")
     ax2.axhline(1.5, color=CRIMSON, linestyle=":", linewidth=1.3, label="Critical Stress (1.5x)")
@@ -150,33 +156,40 @@ def plot_merton_and_el(credit_suite: list[dict[str, Any]], out_path: Path) -> No
         for row in credit_suite
     ])
 
-    tickers = ["INTC", "ORCL", "DAL", "MSFT"]
+    # Rank borrowers by Severe-Stress Expected Loss descending
+    sev_order = (
+        df[df["scenario"] == "Severe Stress (-40% Rev, +200 bps)"]
+        .sort_values("el_musd", ascending=False)["ticker"]
+        .tolist()
+    )
+    tickers = sev_order if sev_order else df["ticker"].drop_duplicates().tolist()
     base = df[df["scenario"] == "Base Case"].set_index("ticker").reindex(tickers)
     mod = df[df["scenario"] == "Moderate Stress (-20% Rev, +200 bps)"].set_index("ticker").reindex(tickers)
     sev = df[df["scenario"] == "Severe Stress (-40% Rev, +200 bps)"].set_index("ticker").reindex(tickers)
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.5, 5.2))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.5, 5.8))
     y = np.arange(len(tickers))
 
     # Panel A: Slope/Dumbbell chart for Merton DD compression
     for i, t in enumerate(tickers):
         ax1.plot([sev.loc[t, "dd"], base.loc[t, "dd"]], [i, i], color="#B8B2A6", linewidth=2.5, zorder=1)
-    ax1.scatter(base["dd"], y, color=NAVY, s=90, zorder=3, label="Base Case DD")
-    ax1.scatter(mod["dd"], y, color=AMBER, s=90, zorder=3, label="Moderate Stress (-20%, +200 bps)")
-    ax1.scatter(sev["dd"], y, color=CRIMSON, s=95, zorder=3, label="Severe Stress (-40%, +200 bps)")
+    ax1.scatter(base["dd"], y, color=NAVY, s=85, zorder=3, label="Base Case DD")
+    ax1.scatter(mod["dd"], y, color=AMBER, s=85, zorder=3, label="Moderate Stress (-20%, +200 bps)")
+    ax1.scatter(sev["dd"], y, color=CRIMSON, s=90, zorder=3, label="Severe Stress (-40%, +200 bps)")
 
+    max_dd = float(max(base["dd"].max(), 12.0))
     for i, t in enumerate(tickers):
-        ax1.text(base.loc[t, "dd"] + 0.28, i, f"{base.loc[t, 'dd']:.1f}σ", fontsize=8.5, color=NAVY, fontweight="bold", va="center", ha="left")
-        ax1.text(sev.loc[t, "dd"] - 0.15, i - 0.24, f"{sev.loc[t, 'dd']:.1f}σ", fontsize=8.5, color=CRIMSON, fontweight="bold", ha="center")
+        ax1.text(base.loc[t, "dd"] + 0.30, i, f"{base.loc[t, 'dd']:.1f}σ", fontsize=8.0, color=NAVY, fontweight="bold", va="center", ha="left")
+        ax1.text(max(0.15, sev.loc[t, "dd"] - 0.15), i - 0.28, f"{sev.loc[t, 'dd']:.1f}σ", fontsize=7.8, color=CRIMSON, fontweight="bold", ha="center")
 
     ax1.axvline(2.0, color=CRIMSON, linestyle="--", linewidth=1.1, label="Elevated Structural Risk (2.0σ)")
     ax1.set_yticks(y)
     ax1.set_yticklabels(tickers, fontweight="bold")
-    ax1.set_ylim(3.55, -0.58)
-    ax1.set_xlim(0.0, 16.2)
+    ax1.set_ylim(len(tickers) - 0.4, -0.6)
+    ax1.set_xlim(0.0, max_dd + 2.4)
     ax1.set_xlabel("Merton Distance-to-Default (Standard Deviations to Default Point)")
     ax1.set_title("Merton Distance-to-Default Cushion Compresses Sharply in Stress")
-    ax1.legend(loc="upper right", frameon=True, facecolor=PANEL_BG)
+    ax1.legend(loc="lower right", frameon=True, facecolor=PANEL_BG)
     _clean_spines(ax1)
 
     # Panel B: Expected Loss ($M per $500M Facility)
@@ -186,12 +199,11 @@ def plot_merton_and_el(credit_suite: list[dict[str, Any]], out_path: Path) -> No
     b2 = ax2.bar(x, mod["el_musd"], width=width, color=AMBER, label="Moderate Stress")
     b3 = ax2.bar(x + width, sev["el_musd"], width=width, color=CRIMSON, label="Severe Stress")
 
-    for bars in (b1, b2, b3):
+    for bars in (b2, b3):
         for bar in bars:
             h = bar.get_height()
-            if h >= 0.3:
-                ax2.text(bar.get_x() + bar.get_width() / 2, h + 0.8, f"${h:.1f}M", ha="center", va="bottom", fontsize=8, color=NAVY, fontweight="bold")
-    ax2.text(3, 1.8, "<$0.1M\n(AAA Stage 1)", ha="center", va="bottom", fontsize=8.2, color=TEAL, fontweight="bold")
+            if h >= 1.0:
+                ax2.text(bar.get_x() + bar.get_width() / 2, h + 0.6, f"${h:.1f}M", ha="center", va="bottom", fontsize=7.2, color=NAVY, fontweight="bold")
 
     ax2.set_xticks(x)
     ax2.set_xticklabels(tickers, fontweight="bold")
@@ -341,6 +353,146 @@ def plot_backtest_and_2022_replay(
     _clean_spines(ax2)
 
     plt.tight_layout()
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    plt.savefig(out_path, dpi=160, bbox_inches="tight", facecolor=BG_COLOR)
+    plt.close(fig)
+
+
+def plot_portfolio_credit_var_and_concentration(
+    cvar_mod: dict[str, Any],
+    cvar_base: dict[str, Any],
+    out_path: Path,
+) -> None:
+    """Chart 5: 50,000-path Vasicek Credit VaR loss distribution & Euler concentration attribution."""
+    _apply_editorial_style()
+    losses = cvar_mod["_losses"]
+    nonzero = losses[losses > 0.0]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.5, 5.6))
+
+    # Panel A: Conditional Non-Zero Loss Distribution (log-y makes 99.9% tail clearly visible)
+    ax1.hist(nonzero, bins=45, color=SLATE, alpha=0.78, edgecolor="white", linewidth=0.5, label=f"Default Paths ({len(nonzero):,}/{cvar_mod['n_paths']:,})")
+    ax1.set_yscale("log")
+
+    ax1.axvline(cvar_mod["simulated_el_musd"], color=TEAL, linestyle="-", linewidth=1.8, label=f"Expected Loss (${cvar_mod['simulated_el_musd']:.0f}M)")
+    ax1.axvline(cvar_mod["credit_var_99_musd"], color=AMBER, linestyle="--", linewidth=1.9, label=f"99.0% Credit VaR (${cvar_mod['credit_var_99_musd']:.0f}M)")
+    ax1.axvline(cvar_mod["credit_var_999_musd"], color=CRIMSON, linestyle="--", linewidth=2.0, label=f"99.9% Credit VaR (${cvar_mod['credit_var_999_musd']:.0f}M)")
+    ax1.axvline(cvar_mod["credit_cvar_999_musd"], color="#7A1C15", linestyle=":", linewidth=2.2, label=f"99.9% Credit ES (${cvar_mod['credit_cvar_999_musd']:.0f}M)")
+    basel_total = cvar_mod["simulated_el_musd"] + cvar_mod["basel_irb_pillar1_capital_musd"]
+    ax1.axvline(basel_total, color=NAVY, linestyle="-.", linewidth=1.8, label=f"EL + Basel IRB Pillar 1 (${basel_total:.0f}M)")
+
+    ax1.annotate(
+        f"Concentration Gap vs Basel ASRF:\n"
+        f"MC Econ Cap (99.9% UL): ${cvar_mod['unexpected_loss_999_musd']:.0f}M\n"
+        f"Basel III IRB Cap: ${cvar_mod['basel_irb_pillar1_capital_musd']:.0f}M\n"
+        f"Concentration Add-on: +${cvar_mod['concentration_capital_addon_musd']:.0f}M\n"
+        f"(Base Case 99.9% VaR: ${cvar_base['credit_var_999_musd']:.0f}M)",
+        xy=(cvar_mod["credit_var_999_musd"], 40),
+        xytext=(cvar_mod["credit_var_999_musd"] * 0.56, 450),
+        fontsize=8.3,
+        color=NAVY,
+        bbox={"boxstyle": "round,pad=0.45", "facecolor": BG_COLOR, "edgecolor": CRIMSON, "linewidth": 1.0},
+        arrowprops={"arrowstyle": "->", "color": CRIMSON, "linewidth": 1.1},
+    )
+
+    ax1.set_xlabel("Portfolio Credit Loss (USD Millions on $4.0B Loan Book)")
+    ax1.set_ylabel("Simulation Path Count (Log Scale)")
+    ax1.set_title("50k-Path Vasicek Copula Loss Tail (Moderate Stress, Wrong-Way LGD)")
+    ax1.legend(loc="upper right", fontsize=8.0, frameon=True, facecolor=PANEL_BG)
+    _clean_spines(ax1)
+
+    # Panel B: Euler 99% Tail ES Contribution vs Equal Exposure Share (12.5%)
+    contribs = cvar_mod["borrower_contributions"]
+    labels = [c["ticker"] for c in contribs]
+    es_shares = [c["euler_es99_share_pct"] for c in contribs]
+    exp_share = contribs[0]["exposure_share_pct"]
+    colors = [CRIMSON if v > exp_share * 1.4 else (AMBER if v > exp_share else TEAL) for v in es_shares]
+
+    y = np.arange(len(labels))
+    bars = ax2.barh(y, es_shares, color=colors, edgecolor="white", height=0.62)
+    ax2.axvline(exp_share, color=NAVY, linestyle="--", linewidth=1.4, label=f"Equal Exposure Weight ({exp_share:.1f}%)")
+    for bar, c in zip(bars, contribs):
+        w = bar.get_width()
+        ax2.text(w + 0.6, bar.get_y() + bar.get_height() / 2, f"{w:.1f}% (${c['euler_es99_contrib_musd']:.0f}M | {c['concentration_ratio']:.1f}x)", va="center", ha="left", fontsize=8.2, color=NAVY, fontweight="bold")
+
+    ax2.set_yticks(y)
+    ax2.set_yticklabels(labels, fontweight="bold")
+    ax2.invert_yaxis()
+    ax2.set_xlim(0, max(es_shares) * 1.42)
+    ax2.set_xlabel("Share of Portfolio 99% Credit Expected Shortfall (%)")
+    ax2.set_title("Euler Tail Risk Decomposition Exposes Single-Name Concentration")
+    ax2.legend(loc="lower right", frameon=True, facecolor=PANEL_BG)
+    _clean_spines(ax2)
+
+    fig.suptitle("CreditPulse Portfolio Credit VaR: Copula Tail Risk & Single-Name Concentration", fontsize=14, fontweight="bold", color=NAVY, y=0.99)
+    fig.text(0.5, 0.935, "8-Borrower USD 4.0B Wholesale Book (USD 500M EAD each) | Basel CRE31 Asset Correlations R(PD) | Systematic Wrong-Way Downturn LGD", ha="center", fontsize=9.3, color=TEXT_MUTED)
+    plt.tight_layout(rect=[0, 0, 1, 0.91])
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    plt.savefig(out_path, dpi=160, bbox_inches="tight", facecolor=BG_COLOR)
+    plt.close(fig)
+
+
+def plot_ifrs9_ecl_and_basel_rwa(
+    ifrs9_ecl: dict[str, Any],
+    basel_irb: dict[str, Any],
+    out_path: Path,
+) -> None:
+    """Chart 6: IFRS 9 Probability-Weighted ECL Cliff Effect & Basel III IRB RWA Procyclicality."""
+    _apply_editorial_style()
+    b_rows = ifrs9_ecl["borrower_ecl"]
+    sc_rows = basel_irb["scenario_summary"]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.5, 5.6))
+
+    # Panel A: IFRS 9 12-Month ECL vs Stage 2/3 Lifetime Cliff Add-on
+    tickers = [r["ticker"] for r in b_rows]
+    ecl_12m = np.array([r["pw_12m_ecl_musd"] for r in b_rows])
+    cliff = np.array([r["cliff_effect_musd"] for r in b_rows])
+    x = np.arange(len(tickers))
+
+    ax1.bar(x, ecl_12m, width=0.58, color=NAVY, label="Probability-Weighted 12M ECL (Stage 1 Baseline)")
+    ax1.bar(x, cliff, width=0.58, bottom=ecl_12m, color=CRIMSON, label="Stage 2/3 Lifetime ECL Cliff Effect (SICR Add-on)")
+
+    for i, r in enumerate(b_rows):
+        tot = r["pw_recognized_ecl_musd"]
+        if tot >= 1.5:
+            ax1.text(i, tot + 1.2, f"${tot:.1f}M\n(+{r['cliff_effect_pct']:.0f}%)", ha="center", va="bottom", fontsize=7.6, color=NAVY, fontweight="bold")
+
+    ps = ifrs9_ecl["portfolio_summary"]
+    ax1.set_xticks(x)
+    ax1.set_xticklabels(tickers, fontweight="bold")
+    ax1.set_ylim(0, max(ecl_12m + cliff) * 1.24)
+    ax1.set_ylabel("Probability-Weighted ECL (USD Millions per $500M Facility)")
+    ax1.set_title(f"IFRS 9 Cliff Effect Adds +${ps['cliff_effect_musd']:.1f}M (+{ps['cliff_effect_pct']:.0f}%) to Provisions")
+    ax1.legend(loc="upper right", frameon=True, facecolor=PANEL_BG)
+    _clean_spines(ax1)
+
+    # Panel B: Basel III IRB Portfolio RWA Inflation Across Macro Stress Regimes
+    sc_labels = ["Base Case", "Rate Shock\n(+200 bps)", "Moderate Stress\n(-20%, +200 bps)", "Severe Stress\n(-40%, +200 bps)"]
+    rwas = [r["total_rwa_musd"] for r in sc_rows]
+    densities = [r["rwa_density_pct"] for r in sc_rows]
+    inflations = [r["rwa_inflation_vs_base_pct"] for r in sc_rows]
+    bar_colors = [NAVY, TEAL, AMBER, CRIMSON]
+
+    bars = ax2.bar(np.arange(len(sc_rows)), rwas, width=0.55, color=bar_colors, edgecolor="white")
+    ax2.axhline(4000.0, color="#666666", linestyle="--", linewidth=1.1, label="100% Standardized Risk-Weight Benchmark ($4.0B)")
+
+    for bar, rwa, dens, infl in zip(bars, rwas, densities, inflations):
+        tag = f"${rwa:,.0f}M\n({dens:.0f}% RW)" if infl == 0 else f"${rwa:,.0f}M\n({dens:.0f}% RW | +{infl:.0f}%)"
+        y_off = 380 if 3300 < rwa < 4050 else 160
+        ax2.text(bar.get_x() + bar.get_width() / 2, rwa + y_off, tag, ha="center", va="bottom", fontsize=8.1, color=NAVY, fontweight="bold")
+
+    ax2.set_xticks(np.arange(len(sc_rows)))
+    ax2.set_xticklabels(sc_labels, fontweight="bold", fontsize=8.8)
+    ax2.set_ylim(0, max(rwas) * 1.24)
+    ax2.set_ylabel("Portfolio Basel III IRB Risk-Weighted Assets (USD Millions)")
+    ax2.set_title("Basel III IRB Procyclicality: RWA Expands Sharply in Downturn")
+    ax2.legend(loc="upper left", frameon=True, facecolor=PANEL_BG)
+    _clean_spines(ax2)
+
+    fig.suptitle("Regulatory & Accounting Impact: IFRS 9 Multi-Scenario ECL & Basel III IRB RWA", fontsize=14, fontweight="bold", color=NAVY, y=0.99)
+    fig.text(0.5, 0.935, "IFRS 9 Weights: 50% Base / 20% Rate / 20% Moderate / 10% Severe (3Y Lifetime Horizon) | Basel CRE31 Corporate IRB (M=2.5Y, 5 bps PD Floor)", ha="center", fontsize=9.2, color=TEXT_MUTED)
+    plt.tight_layout(rect=[0, 0, 1, 0.91])
     out_path.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_path, dpi=160, bbox_inches="tight", facecolor=BG_COLOR)
     plt.close(fig)

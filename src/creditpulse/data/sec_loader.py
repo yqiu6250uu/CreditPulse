@@ -75,6 +75,62 @@ ISSUER_UNIVERSE: dict[str, dict[str, Any]] = {
         "base_lgd": 0.40,
         "facility_ead_musd": 500.0,
     },
+    "BA": {
+        "name": "The Boeing Company",
+        "cik": "0000012927",
+        "sector": "Aerospace & Defense Manufacturing",
+        "credit_tier": "Distressed / Fallen-Angel Watch",
+        "is_manufacturing": True,
+        "floating_debt_ratio": 0.15,
+        "near_term_refi_ratio": 0.18,
+        "maintenance_capex_pct_rev": 0.03,
+        "operating_leverage_fixed_cost_share": 0.52,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.45,
+        "facility_ead_musd": 500.0,
+    },
+    "T": {
+        "name": "AT&T Inc.",
+        "cik": "0000732712",
+        "sector": "Telecom & Connectivity Infrastructure",
+        "credit_tier": "High-Debt Utility-Like IG",
+        "is_manufacturing": False,
+        "floating_debt_ratio": 0.12,
+        "near_term_refi_ratio": 0.15,
+        "maintenance_capex_pct_rev": 0.12,
+        "operating_leverage_fixed_cost_share": 0.55,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.42,
+        "facility_ead_musd": 500.0,
+    },
+    "XOM": {
+        "name": "Exxon Mobil Corporation",
+        "cik": "0000034088",
+        "sector": "Integrated Energy & Commodities",
+        "credit_tier": "Low-Leverage Cyclical AA",
+        "is_manufacturing": True,
+        "floating_debt_ratio": 0.20,
+        "near_term_refi_ratio": 0.15,
+        "maintenance_capex_pct_rev": 0.06,
+        "operating_leverage_fixed_cost_share": 0.40,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.38,
+        "facility_ead_musd": 500.0,
+    },
+    "WMT": {
+        "name": "Walmart Inc.",
+        "cik": "0000104169",
+        "sector": "Consumer Staples & Retail",
+        "credit_tier": "Defensive Thin-Margin AA",
+        "is_manufacturing": False,
+        "floating_debt_ratio": 0.15,
+        "near_term_refi_ratio": 0.15,
+        "maintenance_capex_pct_rev": 0.025,
+        "operating_leverage_fixed_cost_share": 0.12,
+        "seniority": "Senior Unsecured",
+        "base_lgd": 0.40,
+        "facility_ead_musd": 500.0,
+    },
 }
 
 
@@ -146,12 +202,19 @@ def _fetch_companyfacts(cik: str, cache_dir: Path) -> dict[str, Any]:
         return json.loads(cache_file.read_text(encoding="utf-8"))
 
     url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
-    resp = requests.get(url, headers=SEC_HEADERS, timeout=30)
-    resp.raise_for_status()
-    data = resp.json()
-    cache_file.write_text(json.dumps(data), encoding="utf-8")
-    time.sleep(0.25)  # Respect SEC fair-access rate limit
-    return data
+    last_err: Exception | None = None
+    for attempt in range(3):
+        try:
+            resp = requests.get(url, headers=SEC_HEADERS, timeout=30)
+            resp.raise_for_status()
+            data = resp.json()
+            cache_file.write_text(json.dumps(data), encoding="utf-8")
+            time.sleep(0.35)  # Respect SEC fair-access rate limit
+            return data
+        except Exception as exc:
+            last_err = exc
+            time.sleep(1.0 * (attempt + 1))
+    raise RuntimeError(f"Failed to fetch SEC companyfacts for CIK {cik}: {last_err}")
 
 
 def _extract_latest_10k_fact(
@@ -163,8 +226,9 @@ def _extract_latest_10k_fact(
     """Return latest audited 10-K value in USD millions along with provenance."""
     best_item: dict[str, Any] | None = None
     best_tag: str | None = None
+    best_key: tuple[str, int, str] | None = None
 
-    for tag in candidate_tags:
+    for priority_idx, tag in enumerate(candidate_tags):
         concept = us_gaap.get(tag)
         if not concept:
             continue
@@ -188,12 +252,14 @@ def _extract_latest_10k_fact(
             candidates.append(item)
 
         if candidates:
-            # Prefer latest fiscal end, then latest filing date
             candidates.sort(key=lambda x: (x.get("end", ""), x.get("filed", "")), reverse=True)
             chosen = candidates[0]
-            best_item = chosen
-            best_tag = f"us-gaap:{tag}"
-            break
+            # Prefer latest fiscal end date across all candidate tags; break ties by tag priority
+            rank_key = (chosen.get("end", ""), -priority_idx, chosen.get("filed", ""))
+            if best_key is None or rank_key > best_key:
+                best_key = rank_key
+                best_item = chosen
+                best_tag = f"us-gaap:{tag}"
 
     if best_item is None:
         return None, None, None
@@ -271,17 +337,6 @@ def build_issuer_universe(
             tags_used[field] = "fallback_zero"
             return default
 
-        ebit = pull("ebit", ["OperatingIncomeLoss"])
-        da = pull(
-            "da",
-            [
-                "DepreciationDepletionAndAmortization",
-                "DepreciationAndAmortization",
-                "Depreciation",
-            ],
-        )
-        ebitda = ebit + da
-
         interest_exp = abs(
             pull(
                 "interest_expense",
@@ -294,6 +349,30 @@ def build_issuer_universe(
                 ],
             )
         )
+        ebit_val = pull("ebit", ["OperatingIncomeLoss"])
+        if tags_used.get("ebit") == "fallback_zero":
+            pretax = pull(
+                "pretax_income",
+                [
+                    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+                    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+                ],
+            )
+            ebit = pretax + interest_exp
+            tags_used["ebit"] = "derived:PreTaxIncome+InterestExpense"
+        else:
+            ebit = ebit_val
+
+        da = pull(
+            "da",
+            [
+                "DepreciationDepletionAndAmortization",
+                "DepreciationAndAmortization",
+                "DepreciationAmortizationAndAccretionNet",
+                "Depreciation",
+            ],
+        )
+        ebitda = ebit + da
         cash_taxes = abs(
             pull(
                 "cash_taxes",
